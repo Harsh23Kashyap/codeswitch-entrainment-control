@@ -1,0 +1,148 @@
+{
+ "pairs": [
+  {
+   "name": "light ink text on bg",
+   "fg": "#1c2220",
+   "bg": "#f5f6f3",
+   "kind": "text"
+  },
+  {
+   "name": "light ink text on surface",
+   "fg": "#1c2220",
+   "bg": "#ffffff",
+   "kind": "text"
+  },
+  {
+   "name": "light muted text on bg",
+   "fg": "#4b5550",
+   "bg": "#f5f6f3",
+   "kind": "text"
+  },
+  {
+   "name": "light muted text on surface",
+   "fg": "#4b5550",
+   "bg": "#ffffff",
+   "kind": "text"
+  },
+  {
+   "name": "light accent_ink text on bg",
+   "fg": "#8a4808",
+   "bg": "#f5f6f3",
+   "kind": "text"
+  },
+  {
+   "name": "light accent_ink text on surface",
+   "fg": "#8a4808",
+   "bg": "#ffffff",
+   "kind": "text"
+  },
+  {
+   "name": "light accent chart mark or rule on bg",
+   "fg": "#b86614",
+   "bg": "#f5f6f3",
+   "kind": "ui"
+  },
+  {
+   "name": "light accent chart mark or rule on surface",
+   "fg": "#b86614",
+   "bg": "#ffffff",
+   "kind": "ui"
+  },
+  {
+   "name": "light axis chart mark or rule on bg",
+   "fg": "#6b7570",
+   "bg": "#f5f6f3",
+   "kind": "ui"
+  },
+  {
+   "name": "light axis chart mark or rule on surface",
+   "fg": "#6b7570",
+   "bg": "#ffffff",
+   "kind": "ui"
+  },
+  {
+   "name": "light button label on accent ink",
+   "fg": "#ffffff",
+   "bg": "#8a4808",
+   "kind": "text"
+  },
+  {
+   "name": "light focus ring (accent ink) on bg",
+   "fg": "#8a4808",
+   "bg": "#f5f6f3",
+   "kind": "ui"
+  },
+  {
+   "name": "dark ink text on bg",
+   "fg": "#e8ebe9",
+   "bg": "#151918",
+   "kind": "text"
+  },
+  {
+   "name": "dark ink text on surface",
+   "fg": "#e8ebe9",
+   "bg": "#1d2220",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted text on bg",
+   "fg": "#a7b0ab",
+   "bg": "#151918",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted text on surface",
+   "fg": "#a7b0ab",
+   "bg": "#1d2220",
+   "kind": "text"
+  },
+  {
+   "name": "dark accent_ink text on bg",
+   "fg": "#eba868",
+   "bg": "#151918",
+   "kind": "text"
+  },
+  {
+   "name": "dark accent_ink text on surface",
+   "fg": "#eba868",
+   "bg": "#1d2220",
+   "kind": "text"
+  },
+  {
+   "name": "dark accent chart mark or rule on bg",
+   "fg": "#e0954a",
+   "bg": "#151918",
+   "kind": "ui"
+  },
+  {
+   "name": "dark accent chart mark or rule on surface",
+   "fg": "#e0954a",
+   "bg": "#1d2220",
+   "kind": "ui"
+  },
+  {
+   "name": "dark axis chart mark or rule on bg",
+   "fg": "#8d9792",
+   "bg": "#151918",
+   "kind": "ui"
+  },
+  {
+   "name": "dark axis chart mark or rule on surface",
+   "fg": "#8d9792",
+   "bg": "#1d2220",
+   "kind": "ui"
+  },
+  {
+   "name": "dark button label on accent ink",
+   "fg": "#151918",
+   "bg": "#eba868",
+   "kind": "text"
+  },
+  {
+   "name": "dark focus ring (accent ink) on bg",
+   "fg": "#eba868",
+   "bg": "#151918",
+   "kind": "ui"
+  }
+ ]
+}

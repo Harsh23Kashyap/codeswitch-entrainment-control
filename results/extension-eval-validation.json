@@ -1,0 +1,179 @@
+{
+ "validator": "validate/validate_eval.py",
+ "label": "separately implemented local validation",
+ "inputs": {
+  "results/eval/extension-eval.json": "d55860766435402f3e34ede5f09a02299ed43c3e4435b14d32ba165febb27791",
+  "results/extension-run.json": "19dbcca11c9b2312beac2c2b070182272769da8480a500a36a65b0bc6aeb40f7",
+  "results/eval/progress.jsonl": "0c6ddf570845e3b744b7a1bbd120c7fc507928329d28ab9d2091cd506d1113a9",
+  "results/freeze.json": "8897200d98567354b9fc1cdec77766c470a15b346ab37a1ef07694ad2f911803",
+  "PROTOCOL.md": "b827d44a0429ea0a6d6b7e06c37c6559fded460d51264850ef5af01b19a390e0",
+  "../../cache/bangor-miami/miami_chats.tar.gz": "74b744585a69869b1f81ca80b2f486b201113ec48b3be68b8197615521bece68"
+ },
+ "passed": true,
+ "tolerance": "floats: relative 1e-09, absolute 1e-15; integers, strings and lists exact",
+ "scope": "all 28 evaluation conversations (56 speakers, 5 classes) recomputed from the raw .cha files; the paper's own numbers and the acoustic, perplexity and strategy results are not checked",
+ "independence": "own parser and statistics, no producer import; PROTOCOL.md defines tokens, spellings and word lists by reference to the sealed src/entrain.py, so those rules were rewritten from it, and a CHAT convention misread the same way in both would not be caught",
+ "checks": [
+  {
+   "name": "input archive sha256 equals PROTOCOL.md",
+   "ok": true,
+   "detail": "74b744585a69869b1f81ca80b2f486b201113ec48b3be68b8197615521bece68"
+  },
+  {
+   "name": "unpacked .cha files equal the archive members",
+   "ok": true,
+   "detail": "56 of 56 archive members match; 56 .cha files on disk"
+  },
+  {
+   "name": "sealed files match results/freeze.json",
+   "ok": true,
+   "detail": "8 of 8 unchanged"
+  },
+  {
+   "name": "split: cohort 35, development 7 as named in PROTOCOL.md, evaluation 28, k 5",
+   "ok": true,
+   "detail": "all match"
+  },
+  {
+   "name": "speaker records: 56 in cohort order (conversation, then participant order)",
+   "ok": true,
+   "detail": "all match"
+  },
+  {
+   "name": "per-speaker partner score, paper control, matched control, sd, pool size, English shares and token counts match the raw .cha recompute (56 speakers x 5 classes)",
+   "ok": true,
+   "detail": "all match"
+  },
+  {
+   "name": "identities: Equation 1 partner score is symmetric within each conversation, every pool holds 54 non-partners, partner_eshare equals the partner's eshare",
+   "ok": true,
+   "detail": "all match"
+  },
+  {
+   "name": "primary endpoint recomputed from the saved per-speaker records equals the saved primary",
+   "ok": true,
+   "detail": "all match"
+  },
+  {
+   "name": "primary, secondary measures, entraining counts per class, mechanism rho (1,512 pairs) and the English-share Spearman match the raw recompute",
+   "ok": true,
+   "detail": "all match"
+  },
+  {
+   "name": "results/extension-run.json summary: counts, interval, decision rule from PROTOCOL.md",
+   "ok": true,
+   "detail": "all match"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap the score blocks of two speakers in different conversations",
+   "rejected": true,
+   "failed_checks": [
+    "per-speaker partner score, paper control, matched control, sd, pool size, English shares and token counts match the raw .cha recompute (56 speakers x 5 classes)",
+    "identities: Equation 1 partner score is symmetric within each conversation, every pool holds 54 non-partners, partner_eshare equals the partner's eshare",
+    "primary endpoint recomputed from the saved per-speaker records equals the saved primary"
+   ]
+  },
+  {
+   "name": "reorder: reverse the order of the 56 speaker records",
+   "rejected": true,
+   "failed_checks": [
+    "speaker records: 56 in cohort order (conversation, then participant order)"
+   ]
+  },
+  {
+   "name": "score change: one partner score on top-100 words plus 1e-6",
+   "rejected": true,
+   "failed_checks": [
+    "per-speaker partner score, paper control, matched control, sd, pool size, English shares and token counts match the raw .cha recompute (56 speakers x 5 classes)",
+    "identities: Equation 1 partner score is symmetric within each conversation, every pool holds 54 non-partners, partner_eshare equals the partner's eshare"
+   ]
+  },
+  {
+   "name": "score change: saved primary mean plus 1e-6",
+   "rejected": true,
+   "failed_checks": [
+    "primary endpoint recomputed from the saved per-speaker records equals the saved primary",
+    "primary, secondary measures, entraining counts per class, mechanism rho (1,512 pairs) and the English-share Spearman match the raw recompute"
+   ]
+  },
+  {
+   "name": "membership change: move one evaluation conversation into the development list",
+   "rejected": true,
+   "failed_checks": [
+    "split: cohort 35, development 7 as named in PROTOCOL.md, evaluation 28, k 5",
+    "primary endpoint recomputed from the saved per-speaker records equals the saved primary"
+   ]
+  },
+  {
+   "name": "membership change: drop one speaker record",
+   "rejected": true,
+   "failed_checks": [
+    "speaker records: 56 in cohort order (conversation, then participant order)",
+    "identities: Equation 1 partner score is symmetric within each conversation, every pool holds 54 non-partners, partner_eshare equals the partner's eshare",
+    "primary endpoint recomputed from the saved per-speaker records equals the saved primary"
+   ]
+  },
+  {
+   "name": "label flip: swap the two speaker codes of one conversation",
+   "rejected": true,
+   "failed_checks": [
+    "speaker records: 56 in cohort order (conversation, then participant order)",
+    "per-speaker partner score, paper control, matched control, sd, pool size, English shares and token counts match the raw .cha recompute (56 speakers x 5 classes)"
+   ]
+  },
+  {
+   "name": "label flip: decision 'survives matching' to 'inconclusive'",
+   "rejected": true,
+   "failed_checks": [
+    "results/extension-run.json summary: counts, interval, decision rule from PROTOCOL.md"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 0.11019363711287185,
+  "ci95": [
+   0.04944391740723617,
+   0.17094335681850753
+  ],
+  "t": 3.7218059350020343,
+  "p_two_sided": 0.0009194534380624912,
+  "d_z": 0.703355209432829,
+  "n_conversations": 28,
+  "conversations_positive": 25,
+  "paper_style_ci95": [
+   0.19160636808622802,
+   0.30270868231764514
+  ],
+  "R": {
+   "ratio": 0.44584374690934325,
+   "n": 28,
+   "bounded": true,
+   "lo": 0.21301406627604225,
+   "hi": 0.6841037970999494
+  },
+  "mechanism": {
+   "rho": 0.12312733665864074,
+   "p": 1.5704099636151175e-06,
+   "n_pairs": 1512
+  },
+  "conversations_entraining": {
+   "top100_corpus": 27,
+   "top25_corpus": 26,
+   "top25_conv": 24,
+   "filled_pauses": 19,
+   "affirmative": 18
+  },
+  "cohort": 35,
+  "development": [
+   "herring11",
+   "herring15",
+   "herring17",
+   "sastre10",
+   "sastre4",
+   "sastre8",
+   "zeledon6"
+  ]
+ }
+}

@@ -1,0 +1,3107 @@
+{
+ "schema": 1,
+ "package_version": "1.0.0",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Against non-partners matched to the partner's English share, partners keep a lexical advantage of 0.110 Equation 1 units on top-100 corpus words, 95% interval 0.049 to 0.171, over 28 conversations.",
+   "label": "separately implemented local validation",
+   "display_values": [
+    "0.110",
+    "1",
+    "100",
+    "95%",
+    "0.049",
+    "0.171",
+    "28"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The matched advantage is positive in 25 of 28 conversations (t 3.72, df 27, p 0.00092, d_z 0.70).",
+   "label": "separately implemented local validation",
+   "display_values": [
+    "25",
+    "28",
+    "3.72",
+    "27",
+    "0.00092",
+    "0.70"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "The sealed target was a 95% interval above zero, so the target is met and the advantage survives matching.",
+   "label": "separately implemented local validation",
+   "display_values": [
+    "95%"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Against the paper's control, the mean over all 54 non-partners, the same 28 conversations show an advantage of 0.247, 95% interval 0.192 to 0.303.",
+   "label": "separately implemented local validation",
+   "display_values": [
+    "54",
+    "28",
+    "0.247",
+    "95%",
+    "0.192",
+    "0.303"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "The matched advantage is 0.446 times the paper-style advantage, Fieller 95% interval 0.213 to 0.684.",
+   "label": "separately implemented local validation",
+   "display_values": [
+    "0.446",
+    "95%",
+    "0.213",
+    "0.684"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "Matched non-partners are 0.137 Equation 1 units more similar to the speaker than the average non-partner, 95% interval 0.071 to 0.203.",
+   "label": "separately implemented local validation",
+   "display_values": [
+    "0.137",
+    "1",
+    "95%",
+    "0.071",
+    "0.203"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "A speaker's English share and the partner's correlate at Spearman 0.94 over 56 speakers.",
+   "label": "separately implemented local validation",
+   "display_values": [
+    "0.94",
+    "56"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "Across 1,512 pairs of speakers from different conversations, English-share distance correlates with Equation 1 dissimilarity at Spearman rho 0.123 (p 1.6e-6, descriptive because pairs share speakers).",
+   "label": "separately implemented local validation",
+   "display_values": [
+    "1,512",
+    "1",
+    "0.123",
+    "1.6e-6"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "Against the matched control the conversation-level 95% interval is above zero in 5 of 5 word classes.",
+   "label": "separately implemented local validation",
+   "display_values": [
+    "95%",
+    "5",
+    "5"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "The matched advantage is smaller than the paper-style one in 4 of 5 classes; for filled pauses it is 0.0049 against 0.0047.",
+   "label": "separately implemented local validation",
+   "display_values": [
+    "4",
+    "5",
+    "0.0049",
+    "0.0047"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "Under the paper's control, 27, 26, 24, 19 and 18 of 28 conversations entrain on top-100 corpus words, top-25 corpus words, top-25 words per conversation, filled pauses and affirmative cues; the paper reports 38 or 39 of 39.",
+   "label": "separately implemented local validation",
+   "display_values": [
+    "27",
+    "26",
+    "24",
+    "19",
+    "18",
+    "28",
+    "100",
+    "25",
+    "38",
+    "39"
+   ]
+  },
+  {
+   "id": "C12",
+   "text": "Paper-style speaker-level effect sizes on 56 speakers are 0.77 to 1.06 times the effect sizes implied by the paper's reported t values, inside the pre-stated 0.5 to 2.0 band in 5 of 5 classes.",
+   "label": "authored diagnostic",
+   "display_values": [
+    "56",
+    "0.77",
+    "1.06",
+    "0.5",
+    "2.0",
+    "5",
+    "5"
+   ]
+  },
+  {
+   "id": "C13",
+   "text": "On the 7-conversation development slice the same comparison gave 0.39 to 0.51 times the reported effect size, inside the band in 1 of 5 classes.",
+   "label": "actual local execution",
+   "display_values": [
+    "7",
+    "0.39",
+    "0.51",
+    "1",
+    "5"
+   ]
+  },
+  {
+   "id": "C14",
+   "text": "This study uses 35 dyadic code-switched conversations from the public Bangor Miami transcripts, not the paper's 39, because the paper's filter could not be recovered.",
+   "label": "actual local execution",
+   "display_values": [
+    "35",
+    "39"
+   ]
+  },
+  {
+   "id": "C15",
+   "text": "A separately written validator recomputed all 28 evaluation conversations from the raw transcripts, passed 10 of 10 checks and rejected 8 of 8 planted corruptions.",
+   "label": "separately implemented local validation",
+   "display_values": [
+    "28",
+    "10",
+    "10",
+    "8",
+    "8"
+   ]
+  },
+  {
+   "id": "C16",
+   "text": "A clean rerun matched the first run on 1,359 floats (largest difference 0.0) and 547 exact values.",
+   "label": "clean rerun",
+   "display_values": [
+    "1,359",
+    "0.0",
+    "547"
+   ]
+  }
+ ],
+ "source": {
+  "results": "results/eval/extension-eval.json",
+  "results_sha256": "d55860766435402f3e34ede5f09a02299ed43c3e4435b14d32ba165febb27791",
+  "validation": "results/extension-eval-validation.json"
+ },
+ "k_match": 5,
+ "classes": [
+  {
+   "key": "top100_corpus",
+   "label": "Top-100 corpus words"
+  },
+  {
+   "key": "top25_corpus",
+   "label": "Top-25 corpus words"
+  },
+  {
+   "key": "top25_conv",
+   "label": "Top-25 words per conversation"
+  },
+  {
+   "key": "filled_pauses",
+   "label": "Filled pauses"
+  },
+  {
+   "key": "affirmative",
+   "label": "Affirmative cues"
+  }
+ ],
+ "cases": [
+  {
+   "conv": "herring1",
+   "speakers": [
+    {
+     "spk": "LAU",
+     "eshare": 0.9659863945578231,
+     "partner_eshare": 0.9357541899441341,
+     "n_tokens": 3924,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.22070653641714755,
+       "nonpartner_matched": -0.23130239996690194,
+       "nonpartner_all": -0.4748304521928832,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.10387469911346828,
+       "nonpartner_matched": -0.09636759733054458,
+       "nonpartner_all": -0.2497533300064465,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.12005859105495742,
+       "nonpartner_matched": -0.12849177574886578,
+       "nonpartner_all": -0.2302244270844449,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.005949523790429263,
+       "nonpartner_matched": -0.006861376360456939,
+       "nonpartner_all": -0.010044069178072022,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.02598995256184513,
+       "nonpartner_matched": -0.016290292993638794,
+       "nonpartner_all": -0.023731193939970432,
+       "n_nonpartner": 54
+      }
+     }
+    },
+    {
+     "spk": "CHL",
+     "eshare": 0.9357541899441341,
+     "partner_eshare": 0.9659863945578231,
+     "n_tokens": 2593,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.22070653641714755,
+       "nonpartner_matched": -0.2909470795035362,
+       "nonpartner_all": -0.48990772214109446,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.10387469911346828,
+       "nonpartner_matched": -0.1217688910210523,
+       "nonpartner_all": -0.2542440480092048,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.12005859105495742,
+       "nonpartner_matched": -0.1465430328710267,
+       "nonpartner_all": -0.23898982338051164,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.005949523790429263,
+       "nonpartner_matched": -0.008072839945462418,
+       "nonpartner_all": -0.012253573555810806,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.02598995256184513,
+       "nonpartner_matched": -0.024647821952441463,
+       "nonpartner_all": -0.0337150342921367,
+       "n_nonpartner": 54
+      }
+     }
+    }
+   ],
+   "adv": {
+    "top100_corpus": {
+     "matched": 0.040418203318071555,
+     "paper": 0.2616625507498413
+    },
+    "top25_corpus": {
+     "matched": 0.005193545062330163,
+     "paper": 0.14812398989435735
+    },
+    "top25_conv": {
+     "matched": 0.017458813254988825,
+     "paper": 0.11454853417752087
+    },
+    "filled_pauses": {
+     "matched": 0.001517584362530416,
+     "paper": 0.005199297576512152
+    },
+    "affirmative": {
+     "matched": -0.005520895088805003,
+     "paper": 0.0027331615542084374
+    }
+   }
+  },
+  {
+   "conv": "herring10",
+   "speakers": [
+    {
+     "spk": "PAI",
+     "eshare": 0.68359375,
+     "partner_eshare": 0.8075750979538528,
+     "n_tokens": 1308,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.3093154551870148,
+       "nonpartner_matched": -0.3778083399309147,
+       "nonpartner_all": -0.4460463437128165,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.130208578373716,
+       "nonpartner_matched": -0.17035190051641758,
+       "nonpartner_all": -0.21765767879442866,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.15328550145063907,
+       "nonpartner_matched": -0.16918740536908106,
+       "nonpartner_all": -0.20763635676256545,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.0126597663294911,
+       "nonpartner_matched": -0.017966536725604432,
+       "nonpartner_all": -0.019651911113571466,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.006026033090253272,
+       "nonpartner_matched": -0.026013338637588156,
+       "nonpartner_all": -0.02407284354927441,
+       "n_nonpartner": 54
+      }
+     }
+    },
+    {
+     "spk": "SAR",
+     "eshare": 0.8075750979538528,
+     "partner_eshare": 0.68359375,
+     "n_tokens": 2340,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.3093154551870148,
+       "nonpartner_matched": -0.31504719366619205,
+       "nonpartner_all": -0.44634235929787053,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.130208578373716,
+       "nonpartner_matched": -0.12273959284786687,
+       "nonpartner_all": -0.2058008075836069,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.15328550145063907,
+       "nonpartner_matched": -0.144494746716559,
+       "nonpartner_all": -0.2115414670964498,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.0126597663294911,
+       "nonpartner_matched": -0.013964853563967244,
+       "nonpartner_all": -0.012009461285743593,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.006026033090253272,
+       "nonpartner_matched": -0.026851335786833696,
+       "nonpartner_all": -0.023821187358961653,
+       "n_nonpartner": 54
+      }
+     }
+    }
+   ],
+   "adv": {
+    "top100_corpus": {
+     "matched": 0.03711231161153855,
+     "paper": 0.13687889631832867
+    },
+    "top25_corpus": {
+     "matched": 0.016337168308426214,
+     "paper": 0.08152066481530176
+    },
+    "top25_conv": {
+     "matched": 0.0035555745921809767,
+     "paper": 0.056303410478868554
+    },
+    "filled_pauses": {
+     "matched": 0.0033059288152947376,
+     "paper": 0.0031709198701664297
+    },
+    "affirmative": {
+     "matched": 0.020406304121957652,
+     "paper": 0.01792098236386476
+    }
+   }
+  },
+  {
+   "conv": "herring12",
+   "speakers": [
+    {
+     "spk": "MIG",
+     "eshare": 1.0,
+     "partner_eshare": 1.0,
+     "n_tokens": 4946,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.19778631643272002,
+       "nonpartner_matched": -0.2959578215649169,
+       "nonpartner_all": -0.6914352328985578,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.09455391773757478,
+       "nonpartner_matched": -0.150815191687819,
+       "nonpartner_all": -0.36695059084897746,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.15886794117878167,
+       "nonpartner_matched": -0.19265562810025022,
+       "nonpartner_all": -0.31385127134914237,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.011683430677626287,
+       "nonpartner_matched": -0.014870366057179871,
+       "nonpartner_all": -0.02192815302277844,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.03289608489171845,
+       "nonpartner_matched": -0.01103013041747374,
+       "nonpartner_all": -0.03039241359040752,
+       "n_nonpartner": 54
+      }
+     }
+    },
+    {
+     "spk": "TIM",
+     "eshare": 1.0,
+     "partner_eshare": 1.0,
+     "n_tokens": 1338,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.19778631643272002,
+       "nonpartner_matched": -0.2916825303490503,
+       "nonpartner_all": -0.699532709292418,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.09455391773757478,
+       "nonpartner_matched": -0.13034746539866113,
+       "nonpartner_all": -0.3674688738214073,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.15886794117878167,
+       "nonpartner_matched": -0.16151150702318814,
+       "nonpartner_all": -0.2894105577800532,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.011683430677626287,
+       "nonpartner_matched": -0.01568253915458768,
+       "nonpartner_all": -0.018997208517172615,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.03289608489171845,
+       "nonpartner_matched": -0.03214939072040181,
+       "nonpartner_all": -0.04837174946347416,
+       "n_nonpartner": 54
+      }
+     }
+    }
+   ],
+   "adv": {
+    "top100_corpus": {
+     "matched": 0.0960338595242636,
+     "paper": 0.49769765466276783
+    },
+    "top25_corpus": {
+     "matched": 0.04602741080566529,
+     "paper": 0.2726558145976176
+    },
+    "top25_conv": {
+     "matched": 0.0182156263829375,
+     "paper": 0.14276297338581612
+    },
+    "filled_pauses": {
+     "matched": 0.0035930219282574883,
+     "paper": 0.008779250092349242
+    },
+    "affirmative": {
+     "matched": -0.011306324322780673,
+     "paper": 0.006485996635222389
+    }
+   }
+  },
+  {
+   "conv": "herring13",
+   "speakers": [
+    {
+     "spk": "LEA",
+     "eshare": 0.8308181096108023,
+     "partner_eshare": 0.6580406654343808,
+     "n_tokens": 1360,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.33666235959368523,
+       "nonpartner_matched": -0.3376631018738846,
+       "nonpartner_all": -0.4644641638887373,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.13672248803827752,
+       "nonpartner_matched": -0.15725484536560672,
+       "nonpartner_all": -0.22694885640134646,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.16402080188317172,
+       "nonpartner_matched": -0.19798978990952032,
+       "nonpartner_all": -0.2551243917058957,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.005654632448890822,
+       "nonpartner_matched": -0.013987955877380142,
+       "nonpartner_all": -0.010375981267330261,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.0478568047488678,
+       "nonpartner_matched": -0.0425433605110974,
+       "nonpartner_all": -0.04316035864716103,
+       "n_nonpartner": 54
+      }
+     }
+    },
+    {
+     "spk": "VAN",
+     "eshare": 0.6580406654343808,
+     "partner_eshare": 0.8308181096108023,
+     "n_tokens": 2299,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.33666235959368523,
+       "nonpartner_matched": -0.3985114331275656,
+       "nonpartner_all": -0.44928097244489895,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.13672248803827752,
+       "nonpartner_matched": -0.1648496970918668,
+       "nonpartner_all": -0.21514413606138347,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.16402080188317172,
+       "nonpartner_matched": -0.2023097561116584,
+       "nonpartner_all": -0.22934183905720767,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.005654632448890822,
+       "nonpartner_matched": -0.010230486195809381,
+       "nonpartner_all": -0.010898002050755376,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.0478568047488678,
+       "nonpartner_matched": -0.05091485458911098,
+       "nonpartner_all": -0.05132049734741689,
+       "n_nonpartner": 54
+      }
+     }
+    }
+   ],
+   "adv": {
+    "top100_corpus": {
+     "matched": 0.031424907907039834,
+     "paper": 0.12021020857313286
+    },
+    "top25_corpus": {
+     "matched": 0.024329783190459253,
+     "paper": 0.08432400819308744
+    },
+    "top25_conv": {
+     "matched": 0.03612897112741764,
+     "paper": 0.07821231349837995
+    },
+    "filled_pauses": {
+     "matched": 0.00645458858770394,
+     "paper": 0.004982359210151997
+    },
+    "affirmative": {
+     "matched": -0.0011276971987636067,
+     "paper": -0.0006163767515788357
+    }
+   }
+  },
+  {
+   "conv": "herring16",
+   "speakers": [
+    {
+     "spk": "ABE",
+     "eshare": 0.4673992673992674,
+     "partner_eshare": 0.719,
+     "n_tokens": 1422,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.34313832166648534,
+       "nonpartner_matched": -0.41742732194631893,
+       "nonpartner_all": -0.4895657269531489,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.14567037023603707,
+       "nonpartner_matched": -0.2049958516567961,
+       "nonpartner_all": -0.24142234706594512,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.15577760851780656,
+       "nonpartner_matched": -0.17571057646917826,
+       "nonpartner_all": -0.21608143009159164,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.019910211615264024,
+       "nonpartner_matched": -0.014355543413597465,
+       "nonpartner_all": -0.015659591546152287,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.024339180862339254,
+       "nonpartner_matched": -0.0292016797959058,
+       "nonpartner_all": -0.030444870450944513,
+       "n_nonpartner": 54
+      }
+     }
+    },
+    {
+     "spk": "IAN",
+     "eshare": 0.719,
+     "partner_eshare": 0.4673992673992674,
+     "n_tokens": 1047,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.34313832166648534,
+       "nonpartner_matched": -0.3716291490485551,
+       "nonpartner_all": -0.4609474820647377,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.14567037023603707,
+       "nonpartner_matched": -0.14901823837788572,
+       "nonpartner_all": -0.21189182678793703,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.15577760851780656,
+       "nonpartner_matched": -0.1669648932973662,
+       "nonpartner_all": -0.20670837670487205,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.019910211615264024,
+       "nonpartner_matched": -0.02560511981458987,
+       "nonpartner_all": -0.02626638652679481,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.024339180862339254,
+       "nonpartner_matched": -0.0470973764920491,
+       "nonpartner_all": -0.04714297327298307,
+       "n_nonpartner": 54
+      }
+     }
+    }
+   ],
+   "adv": {
+    "top100_corpus": {
+     "matched": 0.05138991383095165,
+     "paper": 0.13211828284245797
+    },
+    "top25_corpus": {
+     "matched": 0.031336674781303836,
+     "paper": 0.08098671669090401
+    },
+    "top25_conv": {
+     "matched": 0.015560126365465665,
+     "paper": 0.0556172948804253
+    },
+    "filled_pauses": {
+     "matched": 7.011999882964443e-05,
+     "paper": 0.0010527774212095234
+    },
+    "affirmative": {
+     "matched": 0.013810347281638196,
+     "paper": 0.01445474099962454
+    }
+   }
+  },
+  {
+   "conv": "herring2",
+   "speakers": [
+    {
+     "spk": "TOM",
+     "eshare": 1.0,
+     "partner_eshare": 1.0,
+     "n_tokens": 1765,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.14372089695600618,
+       "nonpartner_matched": -0.2827248989583967,
+       "nonpartner_all": -0.6979895314880518,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.060647128398177604,
+       "nonpartner_matched": -0.13438257326880695,
+       "nonpartner_all": -0.37249474898486057,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.12430567500795364,
+       "nonpartner_matched": -0.158015491621746,
+       "nonpartner_all": -0.29243298982378846,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.01595626951302492,
+       "nonpartner_matched": -0.012202685963798334,
+       "nonpartner_all": -0.019179002624517324,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.00544423860576345,
+       "nonpartner_matched": -0.01706013213369115,
+       "nonpartner_all": -0.033753535269482826,
+       "n_nonpartner": 54
+      }
+     }
+    },
+    {
+     "spk": "MIG",
+     "eshare": 1.0,
+     "partner_eshare": 1.0,
+     "n_tokens": 3722,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.14372089695600618,
+       "nonpartner_matched": -0.28272917567605693,
+       "nonpartner_all": -0.6955400480481687,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.060647128398177604,
+       "nonpartner_matched": -0.14113188778158853,
+       "nonpartner_all": -0.37954162387739615,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.12430567500795364,
+       "nonpartner_matched": -0.1834542501178711,
+       "nonpartner_all": -0.32642025365291877,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.01595626951302492,
+       "nonpartner_matched": -0.026941924583623746,
+       "nonpartner_all": -0.034549137233915846,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.00544423860576345,
+       "nonpartner_matched": -0.01719080231055219,
+       "nonpartner_all": -0.03241054312121388,
+       "n_nonpartner": 54
+      }
+     }
+    }
+   ],
+   "adv": {
+    "top100_corpus": {
+     "matched": 0.13900614036122064,
+     "paper": 0.553043892812104
+    },
+    "top25_corpus": {
+     "matched": 0.07711010212702013,
+     "paper": 0.3153710580329508
+    },
+    "top25_conv": {
+     "matched": 0.0464291958618549,
+     "paper": 0.18512094673039997
+    },
+    "filled_pauses": {
+     "matched": 0.0036160357606861183,
+     "paper": 0.010907800416191663
+    },
+    "affirmative": {
+     "matched": 0.01168122861635822,
+     "paper": 0.027637800589584906
+    }
+   }
+  },
+  {
+   "conv": "herring3",
+   "speakers": [
+    {
+     "spk": "ASH",
+     "eshare": 1.0,
+     "partner_eshare": 1.0,
+     "n_tokens": 3333,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.2919763515808243,
+       "nonpartner_matched": -0.5399141894967688,
+       "nonpartner_all": -0.43928681401973874,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.15487661314643755,
+       "nonpartner_matched": -0.2792461050839371,
+       "nonpartner_all": -0.21879190830883036,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.14496067976784743,
+       "nonpartner_matched": -0.2931188660971555,
+       "nonpartner_all": -0.20282873947819066,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.012449498507418659,
+       "nonpartner_matched": -0.018492977278441295,
+       "nonpartner_all": -0.011088092328178444,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.013751116379425783,
+       "nonpartner_matched": -0.021346150963324376,
+       "nonpartner_all": -0.02633956241928197,
+       "n_nonpartner": 54
+      }
+     }
+    },
+    {
+     "spk": "JAC",
+     "eshare": 1.0,
+     "partner_eshare": 1.0,
+     "n_tokens": 1546,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.2919763515808243,
+       "nonpartner_matched": -0.3641535137306716,
+       "nonpartner_all": -0.5224224292560552,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.15487661314643755,
+       "nonpartner_matched": -0.17653346426640876,
+       "nonpartner_all": -0.2789834190473466,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.14496067976784743,
+       "nonpartner_matched": -0.19765671841694146,
+       "nonpartner_all": -0.2607973484308684,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.012449498507418659,
+       "nonpartner_matched": -0.017781800461694794,
+       "nonpartner_all": -0.014923621543277824,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.013751116379425783,
+       "nonpartner_matched": -0.020662748764422614,
+       "nonpartner_all": -0.028677987651520808,
+       "n_nonpartner": 54
+      }
+     }
+    }
+   ],
+   "adv": {
+    "top100_corpus": {
+     "matched": 0.16005750003289593,
+     "paper": 0.18887827005707264
+    },
+    "top25_corpus": {
+     "matched": 0.07301317152873538,
+     "paper": 0.0940110505316509
+    },
+    "top25_conv": {
+     "matched": 0.10042711248920105,
+     "paper": 0.08685236418668207
+    },
+    "filled_pauses": {
+     "matched": 0.005687890362649384,
+     "paper": 0.0005563584283094745
+    },
+    "affirmative": {
+     "matched": 0.007253333484447712,
+     "paper": 0.013757658655975606
+    }
+   }
+  },
+  {
+   "conv": "herring5",
+   "speakers": [
+    {
+     "spk": "NOA",
+     "eshare": 1.0,
+     "partner_eshare": 1.0,
+     "n_tokens": 2609,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.19857628452119183,
+       "nonpartner_matched": -0.27743344901086453,
+       "nonpartner_all": -0.6731552987521352,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.08486254370188526,
+       "nonpartner_matched": -0.13891262480094907,
+       "nonpartner_all": -0.3582592188913747,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.1294316776403077,
+       "nonpartner_matched": -0.15827758737890393,
+       "nonpartner_all": -0.278443481656987,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.004874903595930002,
+       "nonpartner_matched": -0.016517609338782248,
+       "nonpartner_all": -0.01210891988692611,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.017299390307298157,
+       "nonpartner_matched": -0.015502347609007264,
+       "nonpartner_all": -0.02749515067302992,
+       "n_nonpartner": 54
+      }
+     }
+    },
+    {
+     "spk": "MEG",
+     "eshare": 1.0,
+     "partner_eshare": 1.0,
+     "n_tokens": 1976,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.19857628452119183,
+       "nonpartner_matched": -0.30031674839703565,
+       "nonpartner_all": -0.7587483251888136,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.08486254370188526,
+       "nonpartner_matched": -0.14962094377055604,
+       "nonpartner_all": -0.4029738490148193,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.1294316776403077,
+       "nonpartner_matched": -0.2025777138163655,
+       "nonpartner_all": -0.3414493306654358,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.004874903595930002,
+       "nonpartner_matched": -0.01553579558517953,
+       "nonpartner_all": -0.009856639558436754,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.017299390307298157,
+       "nonpartner_matched": -0.015476260550930094,
+       "nonpartner_all": -0.03584384187927879,
+       "n_nonpartner": 54
+      }
+     }
+    }
+   ],
+   "adv": {
+    "top100_corpus": {
+     "matched": 0.09029881418275829,
+     "paper": 0.5173755274492826
+    },
+    "top25_corpus": {
+     "matched": 0.05940424058386731,
+     "paper": 0.29575399025121174
+    },
+    "top25_conv": {
+     "matched": 0.050995972957327024,
+     "paper": 0.1805147285209037
+    },
+    "filled_pauses": {
+     "matched": 0.011151798866050885,
+     "paper": 0.00610787612675143
+    },
+    "affirmative": {
+     "matched": -0.001810086227329477,
+     "paper": 0.014370105968856198
+    }
+   }
+  },
+  {
+   "conv": "herring6",
+   "speakers": [
+    {
+     "spk": "JES",
+     "eshare": 0.6628503750493486,
+     "partner_eshare": 0.8991869918699187,
+     "n_tokens": 2587,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.34188328364689624,
+       "nonpartner_matched": -0.3999324477485687,
+       "nonpartner_all": -0.4455346392343983,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.13484440114164076,
+       "nonpartner_matched": -0.1910081569948213,
+       "nonpartner_all": -0.21401996071471394,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.15564386738751715,
+       "nonpartner_matched": -0.17907266749684325,
+       "nonpartner_all": -0.21144153168153662,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.01289641039761505,
+       "nonpartner_matched": -0.011730952429947759,
+       "nonpartner_all": -0.015742582545871523,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.00993640489062806,
+       "nonpartner_matched": -0.025876437610420945,
+       "nonpartner_all": -0.02407666895496678,
+       "n_nonpartner": 54
+      }
+     }
+    },
+    {
+     "spk": "NIC",
+     "eshare": 0.8991869918699187,
+     "partner_eshare": 0.6628503750493486,
+     "n_tokens": 1898,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.34188328364689624,
+       "nonpartner_matched": -0.3664557593715968,
+       "nonpartner_all": -0.4637494886001703,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.13484440114164076,
+       "nonpartner_matched": -0.16258177299176801,
+       "nonpartner_all": -0.22400315604069013,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.15564386738751715,
+       "nonpartner_matched": -0.15909692731514533,
+       "nonpartner_all": -0.2089968027654969,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.01289641039761505,
+       "nonpartner_matched": -0.013158132587719923,
+       "nonpartner_all": -0.010286498415100246,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.00993640489062806,
+       "nonpartner_matched": -0.02880002148941142,
+       "nonpartner_all": -0.02573090447882948,
+       "n_nonpartner": 54
+      }
+     }
+    }
+   ],
+   "adv": {
+    "top100_corpus": {
+     "matched": 0.041310819913186525,
+     "paper": 0.11275878027038805
+    },
+    "top25_corpus": {
+     "matched": 0.04195056385165391,
+     "paper": 0.08416715723606127
+    },
+    "top25_conv": {
+     "matched": 0.013440930018477154,
+     "paper": 0.0545752998359996
+    },
+    "filled_pauses": {
+     "matched": -0.00045186788878121,
+     "paper": 0.00011813008287083447
+    },
+    "affirmative": {
+     "matched": 0.01740182465928812,
+     "paper": 0.014967381826270068
+    }
+   }
+  },
+  {
+   "conv": "herring7",
+   "speakers": [
+    {
+     "spk": "RIC",
+     "eshare": 0.9193363844393593,
+     "partner_eshare": 0.7537707390648567,
+     "n_tokens": 1826,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.297260769516766,
+       "nonpartner_matched": -0.4188007244936049,
+       "nonpartner_all": -0.5107948081671415,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.14594873237738276,
+       "nonpartner_matched": -0.23112777246928876,
+       "nonpartner_all": -0.2822403928382571,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.15268426499994975,
+       "nonpartner_matched": -0.24212583510697314,
+       "nonpartner_all": -0.2794222726250699,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.00641357757971,
+       "nonpartner_matched": -0.013927759906037526,
+       "nonpartner_all": -0.012409608563420771,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.026705186048614812,
+       "nonpartner_matched": -0.05346630326805777,
+       "nonpartner_all": -0.053711321060038474,
+       "n_nonpartner": 54
+      }
+     }
+    },
+    {
+     "spk": "SEB",
+     "eshare": 0.7537707390648567,
+     "partner_eshare": 0.9193363844393593,
+     "n_tokens": 2725,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.297260769516766,
+       "nonpartner_matched": -0.4303843855448384,
+       "nonpartner_all": -0.5318076674090803,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.14594873237738276,
+       "nonpartner_matched": -0.2016436582664815,
+       "nonpartner_all": -0.2792792462351819,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.15268426499994975,
+       "nonpartner_matched": -0.19701778573163836,
+       "nonpartner_all": -0.2811118413301985,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.00641357757971,
+       "nonpartner_matched": -0.011144274594724866,
+       "nonpartner_all": -0.011076008565465997,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.026705186048614812,
+       "nonpartner_matched": -0.02301670999607029,
+       "nonpartner_all": -0.034862878000417936,
+       "n_nonpartner": 54
+      }
+     }
+    }
+   ],
+   "adv": {
+    "top100_corpus": {
+     "matched": 0.12733178550245566,
+     "paper": 0.22404046827134488
+    },
+    "top25_corpus": {
+     "matched": 0.07043698299050238,
+     "paper": 0.1348110871593367
+    },
+    "top25_conv": {
+     "matched": 0.06688754541935599,
+     "paper": 0.12758279197768446
+    },
+    "filled_pauses": {
+     "matched": 0.006122439670671195,
+     "paper": 0.005329230984733385
+    },
+    "affirmative": {
+     "matched": 0.011536320583449215,
+     "paper": 0.017581913481613393
+    }
+   }
+  },
+  {
+   "conv": "herring8",
+   "speakers": [
+    {
+     "spk": "MEL",
+     "eshare": 0.9403938265034593,
+     "partner_eshare": 0.9283469516027656,
+     "n_tokens": 1963,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.1609070122854198,
+       "nonpartner_matched": -0.30572868154352423,
+       "nonpartner_all": -0.46297650519325656,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.052632618164729666,
+       "nonpartner_matched": -0.14189034050145594,
+       "nonpartner_all": -0.2278578202387657,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.0796518538702429,
+       "nonpartner_matched": -0.15486643992331003,
+       "nonpartner_all": -0.20426045161572237,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.01048466395763485,
+       "nonpartner_matched": -0.009869555807896014,
+       "nonpartner_all": -0.01156095711239808,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.013043632787972846,
+       "nonpartner_matched": -0.02943873560475433,
+       "nonpartner_all": -0.025880580377030088,
+       "n_nonpartner": 54
+      }
+     }
+    },
+    {
+     "spk": "ROB",
+     "eshare": 0.9283469516027656,
+     "partner_eshare": 0.9403938265034593,
+     "n_tokens": 1677,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.1609070122854198,
+       "nonpartner_matched": -0.3017040469470932,
+       "nonpartner_all": -0.451736024877841,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.052632618164729666,
+       "nonpartner_matched": -0.13648419052962213,
+       "nonpartner_all": -0.22639423428406025,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.0796518538702429,
+       "nonpartner_matched": -0.1612646894644726,
+       "nonpartner_all": -0.2023631847585721,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.01048466395763485,
+       "nonpartner_matched": -0.011989742255410987,
+       "nonpartner_all": -0.016036584269810777,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.013043632787972846,
+       "nonpartner_matched": -0.023015558817406943,
+       "nonpartner_all": -0.025627473426265503,
+       "n_nonpartner": 54
+      }
+     }
+    }
+   ],
+   "adv": {
+    "top100_corpus": {
+     "matched": 0.1428093519598889,
+     "paper": 0.296449252750129
+    },
+    "top25_corpus": {
+     "matched": 0.08655464735080937,
+     "paper": 0.1744934090966833
+    },
+    "top25_conv": {
+     "matched": 0.07841371082364842,
+     "paper": 0.12365996431690432
+    },
+    "filled_pauses": {
+     "matched": 0.00044498507401865076,
+     "paper": 0.003314106733469579
+    },
+    "affirmative": {
+     "matched": 0.013183514423107792,
+     "paper": 0.012710394113674951
+    }
+   }
+  },
+  {
+   "conv": "herring9",
+   "speakers": [
+    {
+     "spk": "CLA",
+     "eshare": 0.9841612670986322,
+     "partner_eshare": 0.9916351861845656,
+     "n_tokens": 2855,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.1907882660614972,
+       "nonpartner_matched": -0.36501919080032175,
+       "nonpartner_all": -0.4952625817716521,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.082387717688082,
+       "nonpartner_matched": -0.21210702619770472,
+       "nonpartner_all": -0.2495809119820859,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.09809363333307237,
+       "nonpartner_matched": -0.22686424065070687,
+       "nonpartner_all": -0.22008111260962107,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.007355516637478109,
+       "nonpartner_matched": -0.00787948477942936,
+       "nonpartner_all": -0.012202005566353098,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.008747449359041367,
+       "nonpartner_matched": -0.02518813673065388,
+       "nonpartner_all": -0.02753771933241357,
+       "n_nonpartner": 54
+      }
+     }
+    },
+    {
+     "spk": "LUK",
+     "eshare": 0.9916351861845656,
+     "partner_eshare": 0.9841612670986322,
+     "n_tokens": 3803,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.1907882660614972,
+       "nonpartner_matched": -0.31711397452049617,
+       "nonpartner_all": -0.4790382176934344,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.082387717688082,
+       "nonpartner_matched": -0.16967928189674514,
+       "nonpartner_all": -0.23688519411208303,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.09809363333307237,
+       "nonpartner_matched": -0.18275543542413247,
+       "nonpartner_all": -0.20908190580859667,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.007355516637478109,
+       "nonpartner_matched": -0.009327638696767207,
+       "nonpartner_all": -0.010252872276174031,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.008747449359041367,
+       "nonpartner_matched": -0.028162027905817632,
+       "nonpartner_all": -0.02533532001163185,
+       "n_nonpartner": 54
+      }
+     }
+    }
+   ],
+   "adv": {
+    "top100_corpus": {
+     "matched": 0.15027831659891175,
+     "paper": 0.296362133671046
+    },
+    "top25_corpus": {
+     "matched": 0.10850543635914293,
+     "paper": 0.16084533535900247
+    },
+    "top25_conv": {
+     "matched": 0.1067162047043473,
+     "paper": 0.1164878758760365
+    },
+    "filled_pauses": {
+     "matched": 0.0012480451006201742,
+     "paper": 0.003871922283785456
+    },
+    "affirmative": {
+     "matched": 0.01792763295919439,
+     "paper": 0.017689070312981343
+    }
+   }
+  },
+  {
+   "conv": "sastre11",
+   "speakers": [
+    {
+     "spk": "DIE",
+     "eshare": 0.7616747181964574,
+     "partner_eshare": 0.05710814094775213,
+     "n_tokens": 5057,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.7119679018333347,
+       "nonpartner_matched": -0.38578970868833645,
+       "nonpartner_all": -0.4273288628212815,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.35489275740771997,
+       "nonpartner_matched": -0.18978135301021404,
+       "nonpartner_all": -0.22062414028820618,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.3862896864959238,
+       "nonpartner_matched": -0.18265787089291996,
+       "nonpartner_all": -0.213243798149242,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.007547313808997913,
+       "nonpartner_matched": -0.012779307394459542,
+       "nonpartner_all": -0.010255491018742853,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.03475153941905635,
+       "nonpartner_matched": -0.03274306446239674,
+       "nonpartner_all": -0.02350941767912564,
+       "n_nonpartner": 54
+      }
+     }
+    },
+    {
+     "spk": "EVE",
+     "eshare": 0.05710814094775213,
+     "partner_eshare": 0.7616747181964574,
+     "n_tokens": 1679,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.7119679018333347,
+       "nonpartner_matched": -0.7542480546100023,
+       "nonpartner_all": -0.6987608271982956,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.35489275740771997,
+       "nonpartner_matched": -0.3656125219900944,
+       "nonpartner_all": -0.34085977379950144,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.3862896864959238,
+       "nonpartner_matched": -0.3954525605358248,
+       "nonpartner_all": -0.3621168546688807,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.007547313808997913,
+       "nonpartner_matched": -0.012980343725030217,
+       "nonpartner_all": -0.012349206315405904,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.03475153941905635,
+       "nonpartner_matched": -0.042416997232456045,
+       "nonpartner_all": -0.03950882523262136,
+       "n_nonpartner": 54
+      }
+     }
+    }
+   ],
+   "adv": {
+    "top100_corpus": {
+     "matched": -0.14194902018416533,
+     "paper": -0.14892305682354612
+    },
+    "top25_corpus": {
+     "matched": -0.07719581990756574,
+     "paper": -0.07415080036386618
+    },
+    "top25_conv": {
+     "matched": -0.09723447078155145,
+     "paper": -0.09860936008686244
+    },
+    "filled_pauses": {
+     "matched": 0.005332511750746967,
+     "paper": 0.0037550348580764658
+    },
+    "affirmative": {
+     "matched": 0.0028284914283700432,
+     "paper": -0.0032424179631828504
+    }
+   }
+  },
+  {
+   "conv": "sastre12",
+   "speakers": [
+    {
+     "spk": "SAM",
+     "eshare": 0.9505843071786311,
+     "partner_eshare": 0.9264836138175376,
+     "n_tokens": 3105,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.17749656608869263,
+       "nonpartner_matched": -0.30763632301413724,
+       "nonpartner_all": -0.5064073107188298,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.0741856674878345,
+       "nonpartner_matched": -0.11685752861339978,
+       "nonpartner_all": -0.2409809900080799,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.08319112600261158,
+       "nonpartner_matched": -0.1831727565812074,
+       "nonpartner_all": -0.26714315062483956,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.0037991894158938915,
+       "nonpartner_matched": -0.010989849147662939,
+       "nonpartner_all": -0.010914415859383322,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.01930371094520643,
+       "nonpartner_matched": -0.022089071801533113,
+       "nonpartner_all": -0.030736508154805355,
+       "n_nonpartner": 54
+      }
+     }
+    },
+    {
+     "spk": "MAD",
+     "eshare": 0.9264836138175376,
+     "partner_eshare": 0.9505843071786311,
+     "n_tokens": 3469,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.17749656608869263,
+       "nonpartner_matched": -0.28193298615930246,
+       "nonpartner_all": -0.5023285316716448,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.0741856674878345,
+       "nonpartner_matched": -0.11408540612902618,
+       "nonpartner_all": -0.2436432249484718,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.08319112600261158,
+       "nonpartner_matched": -0.1665817664353542,
+       "nonpartner_all": -0.2564817257485608,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.0037991894158938915,
+       "nonpartner_matched": -0.007271224462038617,
+       "nonpartner_all": -0.011207012822289641,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.01930371094520643,
+       "nonpartner_matched": -0.019303040844821862,
+       "nonpartner_all": -0.025512139121919228,
+       "n_nonpartner": 54
+      }
+     }
+    }
+   ],
+   "adv": {
+    "top100_corpus": {
+     "matched": 0.11728808849802724,
+     "paper": 0.3268713551065447
+    },
+    "top25_corpus": {
+     "matched": 0.041285799883378466,
+     "paper": 0.16812643999044136
+    },
+    "top25_conv": {
+     "matched": 0.09168613550566923,
+     "paper": 0.1786213121840886
+    },
+    "filled_pauses": {
+     "matched": 0.005331347388956886,
+     "paper": 0.00726152492494259
+    },
+    "affirmative": {
+     "matched": 0.0013923453779710604,
+     "paper": 0.008820612693155865
+    }
+   }
+  },
+  {
+   "conv": "sastre13",
+   "speakers": [
+    {
+     "spk": "COL",
+     "eshare": 1.0,
+     "partner_eshare": 1.0,
+     "n_tokens": 4536,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.26548820241044274,
+       "nonpartner_matched": -0.9575581401659778,
+       "nonpartner_all": -0.5698658222474706,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.14035945173791828,
+       "nonpartner_matched": -0.5729170403793058,
+       "nonpartner_all": -0.3306906426826116,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.19057617004870947,
+       "nonpartner_matched": -0.44137862023108204,
+       "nonpartner_all": -0.2913967144160751,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.00423294808830426,
+       "nonpartner_matched": -0.021408427666251586,
+       "nonpartner_all": -0.010975827373421732,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.045775539386197356,
+       "nonpartner_matched": -0.03463506849290342,
+       "nonpartner_all": -0.022870236066677294,
+       "n_nonpartner": 54
+      }
+     }
+    },
+    {
+     "spk": "ELI",
+     "eshare": 1.0,
+     "partner_eshare": 1.0,
+     "n_tokens": 2452,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.26548820241044274,
+       "nonpartner_matched": -0.96218791248898,
+       "nonpartner_all": -0.5894850666481578,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.14035945173791828,
+       "nonpartner_matched": -0.5483164738854105,
+       "nonpartner_all": -0.3216846258414884,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.19057617004870947,
+       "nonpartner_matched": -0.45255585510664414,
+       "nonpartner_all": -0.30767897623470786,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.00423294808830426,
+       "nonpartner_matched": -0.018603156739033826,
+       "nonpartner_all": -0.009539882317371481,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.045775539386197356,
+       "nonpartner_matched": -0.07291080337481794,
+       "nonpartner_all": -0.05570365831397479,
+       "n_nonpartner": 54
+      }
+     }
+    }
+   ],
+   "adv": {
+    "top100_corpus": {
+     "matched": 0.694384823917036,
+     "paper": 0.31418724203737153
+    },
+    "top25_corpus": {
+     "matched": 0.42025730539443984,
+     "paper": 0.18582818252413172
+    },
+    "top25_conv": {
+     "matched": 0.2563910676201536,
+     "paper": 0.10896167527668205
+    },
+    "filled_pauses": {
+     "matched": 0.015772844114338446,
+     "paper": 0.006024906757092347
+    },
+    "affirmative": {
+     "matched": 0.007997396547663321,
+     "paper": -0.006488592195871314
+    }
+   }
+  },
+  {
+   "conv": "sastre2",
+   "speakers": [
+    {
+     "spk": "AVA",
+     "eshare": 1.0,
+     "partner_eshare": 0.9991745769706974,
+     "n_tokens": 4925,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.46091174615615416,
+       "nonpartner_matched": -0.3639482917818488,
+       "nonpartner_all": -0.7186299199559968,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.2558505446596413,
+       "nonpartner_matched": -0.17508672191053026,
+       "nonpartner_all": -0.38259917142631494,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.2534588999855084,
+       "nonpartner_matched": -0.1998967061389052,
+       "nonpartner_all": -0.3498222178239505,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.006350423215951374,
+       "nonpartner_matched": -0.018580278401878376,
+       "nonpartner_all": -0.015463203007907404,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.03974796862466552,
+       "nonpartner_matched": -0.0216549116627951,
+       "nonpartner_all": -0.03535579735909598,
+       "n_nonpartner": 54
+      }
+     }
+    },
+    {
+     "spk": "LUI",
+     "eshare": 0.9991745769706974,
+     "partner_eshare": 1.0,
+     "n_tokens": 2487,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.46091174615615416,
+       "nonpartner_matched": -0.42632402201087716,
+       "nonpartner_all": -0.4923058977499946,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.2558505446596413,
+       "nonpartner_matched": -0.2198957239993214,
+       "nonpartner_all": -0.23886857800202452,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.2534588999855084,
+       "nonpartner_matched": -0.20123862366049158,
+       "nonpartner_all": -0.2047954802620774,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.006350423215951374,
+       "nonpartner_matched": -0.01595585275913493,
+       "nonpartner_all": -0.011857361399229285,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.03974796862466552,
+       "nonpartner_matched": -0.038437365171406446,
+       "nonpartner_all": -0.029185220200831568,
+       "n_nonpartner": 54
+      }
+     }
+    }
+   ],
+   "adv": {
+    "top100_corpus": {
+     "matched": -0.06577558925979121,
+     "paper": 0.14455616269684157
+    },
+    "top25_corpus": {
+     "matched": -0.05835932170471547,
+     "paper": 0.054883330054528445
+    },
+    "top25_conv": {
+     "matched": -0.05289123508581001,
+     "paper": 0.023849949057505537
+    },
+    "filled_pauses": {
+     "matched": 0.010917642364555282,
+     "paper": 0.0073098589876169715
+    },
+    "affirmative": {
+     "matched": -0.009701830207564752,
+     "paper": -0.007477459844701745
+    }
+   }
+  },
+  {
+   "conv": "sastre5",
+   "speakers": [
+    {
+     "spk": "LIL",
+     "eshare": 1.0,
+     "partner_eshare": 1.0,
+     "n_tokens": 2410,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.3117414419087137,
+       "nonpartner_matched": -0.3368792785473793,
+       "nonpartner_all": -0.5438464302725495,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.1458918383224659,
+       "nonpartner_matched": -0.17620434435417828,
+       "nonpartner_all": -0.276844290781047,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.16562546310017784,
+       "nonpartner_matched": -0.16806022276671176,
+       "nonpartner_all": -0.24264057156803046,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.011160714285714286,
+       "nonpartner_matched": -0.01729205805369687,
+       "nonpartner_all": -0.014727473224727018,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.014694168642560759,
+       "nonpartner_matched": -0.020802822121007605,
+       "nonpartner_all": -0.030989901668599065,
+       "n_nonpartner": 54
+      }
+     }
+    },
+    {
+     "spk": "VIC",
+     "eshare": 1.0,
+     "partner_eshare": 1.0,
+     "n_tokens": 1792,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.3117414419087137,
+       "nonpartner_matched": -0.28214790364406134,
+       "nonpartner_all": -0.7075157051547051,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.1458918383224659,
+       "nonpartner_matched": -0.1314101678059199,
+       "nonpartner_all": -0.3635131063333887,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.16562546310017784,
+       "nonpartner_matched": -0.1781955264959787,
+       "nonpartner_all": -0.3372417135748422,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.011160714285714286,
+       "nonpartner_matched": -0.01894812530938707,
+       "nonpartner_all": -0.015549306071509592,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.014694168642560759,
+       "nonpartner_matched": -0.015715832233902348,
+       "nonpartner_all": -0.034753716064419765,
+       "n_nonpartner": 54
+      }
+     }
+    }
+   ],
+   "adv": {
+    "top100_corpus": {
+     "matched": -0.002227850812993426,
+     "paper": 0.3139396258049136
+    },
+    "top25_corpus": {
+     "matched": 0.00791541775758317,
+     "paper": 0.1742868602347519
+    },
+    "top25_conv": {
+     "matched": 0.0075024115311673745,
+     "paper": 0.12431567947125849
+    },
+    "filled_pauses": {
+     "matched": 0.006959377395827684,
+     "paper": 0.003977675362404018
+    },
+    "affirmative": {
+     "matched": 0.003565158534894218,
+     "paper": 0.018177640223948657
+    }
+   }
+  },
+  {
+   "conv": "sastre6",
+   "speakers": [
+    {
+     "spk": "AAR",
+     "eshare": 0.8789656091708877,
+     "partner_eshare": 0.8594009983361065,
+     "n_tokens": 3881,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.2521236459465857,
+       "nonpartner_matched": -0.32938266766238555,
+       "nonpartner_all": -0.47300298834202475,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.10471004246244472,
+       "nonpartner_matched": -0.14807340804340552,
+       "nonpartner_all": -0.2317381772194081,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.10625917802594671,
+       "nonpartner_matched": -0.17708469238079022,
+       "nonpartner_all": -0.2298819034248178,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.019204881819495857,
+       "nonpartner_matched": -0.017568495994228182,
+       "nonpartner_all": -0.020159985895897698,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.011226886038507385,
+       "nonpartner_matched": -0.020919324413392386,
+       "nonpartner_all": -0.022950094971652107,
+       "n_nonpartner": 54
+      }
+     }
+    },
+    {
+     "spk": "ALY",
+     "eshare": 0.8594009983361065,
+     "partner_eshare": 0.8789656091708877,
+     "n_tokens": 1230,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.2521236459465857,
+       "nonpartner_matched": -0.3291887262811766,
+       "nonpartner_all": -0.4712334479412212,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.10471004246244472,
+       "nonpartner_matched": -0.14175434016830502,
+       "nonpartner_all": -0.2224216018308253,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.10625917802594671,
+       "nonpartner_matched": -0.15938290328593605,
+       "nonpartner_all": -0.20948705320432637,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.019204881819495857,
+       "nonpartner_matched": -0.011226893002908708,
+       "nonpartner_all": -0.010857194718530418,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.011226886038507385,
+       "nonpartner_matched": -0.02629660801007642,
+       "nonpartner_all": -0.02705610898867754,
+       "n_nonpartner": 54
+      }
+     }
+    }
+   ],
+   "adv": {
+    "top100_corpus": {
+     "matched": 0.07716205102519541,
+     "paper": 0.21999457219503726
+    },
+    "top25_corpus": {
+     "matched": 0.04020383164341054,
+     "paper": 0.12236984706267198
+    },
+    "top25_conv": {
+     "matched": 0.061974619807416406,
+     "paper": 0.11342530028862537
+    },
+    "filled_pauses": {
+     "matched": -0.004807187320927411,
+     "paper": -0.0036962915122817977
+    },
+    "affirmative": {
+     "matched": 0.012381080173227017,
+     "paper": 0.01377621594165744
+    }
+   }
+  },
+  {
+   "conv": "sastre7",
+   "speakers": [
+    {
+     "spk": "JAD",
+     "eshare": 0.9786571809693198,
+     "partner_eshare": 0.953662182361734,
+     "n_tokens": 2335,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.23030464090600133,
+       "nonpartner_matched": -0.26801398120417985,
+       "nonpartner_all": -0.496046867784515,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.10629570763467622,
+       "nonpartner_matched": -0.10081362075640661,
+       "nonpartner_all": -0.2398514625594919,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.12388525754702999,
+       "nonpartner_matched": -0.12717596635451192,
+       "nonpartner_all": -0.22252211937237926,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.004626085356692032,
+       "nonpartner_matched": -0.007692599690246571,
+       "nonpartner_all": -0.009885353118293387,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.009608888298334464,
+       "nonpartner_matched": -0.018670195479586368,
+       "nonpartner_all": -0.02806160890510059,
+       "n_nonpartner": 54
+      }
+     }
+    },
+    {
+     "spk": "JUL",
+     "eshare": 0.953662182361734,
+     "partner_eshare": 0.9786571809693198,
+     "n_tokens": 2095,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.23030464090600133,
+       "nonpartner_matched": -0.30819439411696614,
+       "nonpartner_all": -0.49756282411131764,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.10629570763467622,
+       "nonpartner_matched": -0.14677529409261103,
+       "nonpartner_all": -0.23859836582898802,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.12388525754702999,
+       "nonpartner_matched": -0.18588588131750497,
+       "nonpartner_all": -0.24844212541713387,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.004626085356692032,
+       "nonpartner_matched": -0.00736469857899814,
+       "nonpartner_all": -0.010446869842905736,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.009608888298334464,
+       "nonpartner_matched": -0.014791998305492517,
+       "nonpartner_all": -0.02634264903661791,
+       "n_nonpartner": 54
+      }
+     }
+    }
+   ],
+   "adv": {
+    "top100_corpus": {
+     "matched": 0.05779954675457166,
+     "paper": 0.26650020504191496
+    },
+    "top25_corpus": {
+     "matched": 0.017498749789832596,
+     "paper": 0.13292920655956375
+    },
+    "top25_conv": {
+     "matched": 0.032645666288978456,
+     "paper": 0.11159686484772659
+    },
+    "filled_pauses": {
+     "matched": 0.002902563777930323,
+     "paper": 0.00554002612390753
+    },
+    "affirmative": {
+     "matched": 0.007122208594204978,
+     "paper": 0.017593240672524785
+    }
+   }
+  },
+  {
+   "conv": "sastre9",
+   "speakers": [
+    {
+     "spk": "KAY",
+     "eshare": 0.7258100558659217,
+     "partner_eshare": 0.7111886369299776,
+     "n_tokens": 4513,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.17388119529435223,
+       "nonpartner_matched": -0.3073111795347493,
+       "nonpartner_all": -0.4241633437502199,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.07595286464018107,
+       "nonpartner_matched": -0.13323389158988314,
+       "nonpartner_all": -0.20344266561308738,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.07426637564273188,
+       "nonpartner_matched": -0.13758298007942976,
+       "nonpartner_all": -0.1838890447264252,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.0020290236939460977,
+       "nonpartner_matched": -0.014199041175377819,
+       "nonpartner_all": -0.010634125179791,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.019685912171868825,
+       "nonpartner_matched": -0.02032794506955947,
+       "nonpartner_all": -0.021987810336848466,
+       "n_nonpartner": 54
+      }
+     }
+    },
+    {
+     "spk": "VAL",
+     "eshare": 0.7111886369299776,
+     "partner_eshare": 0.7258100558659217,
+     "n_tokens": 4045,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.17388119529435223,
+       "nonpartner_matched": -0.30119179166831694,
+       "nonpartner_all": -0.4171043719677756,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.07595286464018107,
+       "nonpartner_matched": -0.14150982605073578,
+       "nonpartner_all": -0.21161558913144973,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.07426637564273188,
+       "nonpartner_matched": -0.14339208131789924,
+       "nonpartner_all": -0.1890332044666682,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.0020290236939460977,
+       "nonpartner_matched": -0.012821402511890618,
+       "nonpartner_all": -0.011319895387228697,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.019685912171868825,
+       "nonpartner_matched": -0.02708409988922388,
+       "nonpartner_all": -0.02874421082902399,
+       "n_nonpartner": 54
+      }
+     }
+    }
+   ],
+   "adv": {
+    "top100_corpus": {
+     "matched": 0.13037029030718092,
+     "paper": 0.24675266256464554
+    },
+    "top25_corpus": {
+     "matched": 0.061418994180128375,
+     "paper": 0.1315762627320875
+    },
+    "top25_conv": {
+     "matched": 0.06622115505593261,
+     "paper": 0.1121947489538148
+    },
+    "filled_pauses": {
+     "matched": 0.01148119814968812,
+     "paper": 0.00894798658956375
+    },
+    "affirmative": {
+     "matched": 0.004020110307522848,
+     "paper": 0.005680098411067404
+    }
+   }
+  },
+  {
+   "conv": "zeledon11",
+   "speakers": [
+    {
+     "spk": "SEA",
+     "eshare": 0.9852534562211982,
+     "partner_eshare": 0.9789320741009807,
+     "n_tokens": 3270,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.2888514397147388,
+       "nonpartner_matched": -0.3389223272171442,
+       "nonpartner_all": -0.5538613583497107,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.17316814495258337,
+       "nonpartner_matched": -0.19179631861594992,
+       "nonpartner_all": -0.3220709424649463,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.20489980874434538,
+       "nonpartner_matched": -0.21382841056234247,
+       "nonpartner_all": -0.29407539564175694,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.010264016677757951,
+       "nonpartner_matched": -0.00605614773286221,
+       "nonpartner_all": -0.011295550377353906,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.014844109535523559,
+       "nonpartner_matched": -0.016715839644871788,
+       "nonpartner_all": -0.027416351719844325,
+       "n_nonpartner": 54
+      }
+     }
+    },
+    {
+     "spk": "ANT",
+     "eshare": 0.9789320741009807,
+     "partner_eshare": 0.9852534562211982,
+     "n_tokens": 2771,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.2888514397147388,
+       "nonpartner_matched": -0.29348456916301346,
+       "nonpartner_all": -0.48603758706537525,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.17316814495258337,
+       "nonpartner_matched": -0.13276669906524557,
+       "nonpartner_all": -0.2293072194042706,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.20489980874434538,
+       "nonpartner_matched": -0.16698413934503248,
+       "nonpartner_all": -0.21887921967511248,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.010264016677757951,
+       "nonpartner_matched": -0.013666646544006133,
+       "nonpartner_all": -0.018908819360991983,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.014844109535523559,
+       "nonpartner_matched": -0.023733696208290068,
+       "nonpartner_all": -0.026403396113541335,
+       "n_nonpartner": 54
+      }
+     }
+    }
+   ],
+   "adv": {
+    "top100_corpus": {
+     "matched": 0.02735200847534003,
+     "paper": 0.23109803299280418
+    },
+    "top25_corpus": {
+     "matched": -0.01088663611198562,
+     "paper": 0.10252093598202505
+    },
+    "top25_conv": {
+     "matched": -0.014493533790657903,
+     "paper": 0.051577498914089304
+    },
+    "filled_pauses": {
+     "matched": -0.00040261953932378,
+     "paper": 0.0048381681914149936
+    },
+    "affirmative": {
+     "matched": 0.005380658391057369,
+     "paper": 0.012065764381169271
+    }
+   }
+  },
+  {
+   "conv": "zeledon13",
+   "speakers": [
+    {
+     "spk": "ARI",
+     "eshare": 0.9961468721668177,
+     "partner_eshare": 0.995754408883083,
+     "n_tokens": 4546,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.2496000448190104,
+       "nonpartner_matched": -0.5113169875674882,
+       "nonpartner_all": -0.5101655867587591,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.12504468977854127,
+       "nonpartner_matched": -0.24434401039767914,
+       "nonpartner_all": -0.24067955437629796,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.17818623276797765,
+       "nonpartner_matched": -0.252624183921918,
+       "nonpartner_all": -0.23409505358297708,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.0034219901233319134,
+       "nonpartner_matched": -0.010398218253511188,
+       "nonpartner_all": -0.010710057105311829,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.012719210436570412,
+       "nonpartner_matched": -0.02710040880633039,
+       "nonpartner_all": -0.023134365514418012,
+       "n_nonpartner": 54
+      }
+     }
+    },
+    {
+     "spk": "AVE",
+     "eshare": 0.995754408883083,
+     "partner_eshare": 0.9961468721668177,
+     "n_tokens": 3149,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.2496000448190104,
+       "nonpartner_matched": -0.6942281155918497,
+       "nonpartner_all": -0.5709061426537387,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.12504468977854127,
+       "nonpartner_matched": -0.3623518089665583,
+       "nonpartner_all": -0.2954216177732363,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.17818623276797765,
+       "nonpartner_matched": -0.35342648613779815,
+       "nonpartner_all": -0.3046608848979245,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.0034219901233319134,
+       "nonpartner_matched": -0.012764203265362525,
+       "nonpartner_all": -0.009995482266537604,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.012719210436570412,
+       "nonpartner_matched": -0.03661173089540837,
+       "nonpartner_all": -0.027354492048423305,
+       "n_nonpartner": 54
+      }
+     }
+    }
+   ],
+   "adv": {
+    "top100_corpus": {
+     "matched": 0.3531725067606585,
+     "paper": 0.2909358198872385
+    },
+    "top25_corpus": {
+     "matched": 0.17830321990357745,
+     "paper": 0.14300589629622584
+    },
+    "top25_conv": {
+     "matched": 0.12483910226188041,
+     "paper": 0.09119173647247311
+    },
+    "filled_pauses": {
+     "matched": 0.008159220636104943,
+     "paper": 0.006930779562592804
+    },
+    "affirmative": {
+     "matched": 0.019136859414298962,
+     "paper": 0.012525218344850245
+    }
+   }
+  },
+  {
+   "conv": "zeledon14",
+   "speakers": [
+    {
+     "spk": "HER",
+     "eshare": 1.0,
+     "partner_eshare": 1.0,
+     "n_tokens": 4144,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.16349413249019548,
+       "nonpartner_matched": -0.27081232151595913,
+       "nonpartner_all": -0.6263981928939469,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.060104733529930385,
+       "nonpartner_matched": -0.1371181473040585,
+       "nonpartner_all": -0.3492609307829074,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.10579948621287204,
+       "nonpartner_matched": -0.1589009907867166,
+       "nonpartner_all": -0.29834963533186737,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.003492384397896209,
+       "nonpartner_matched": -0.015728095232970113,
+       "nonpartner_all": -0.010260580114877096,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.0058549691423707174,
+       "nonpartner_matched": -0.016446750250476615,
+       "nonpartner_all": -0.028832722303833117,
+       "n_nonpartner": 54
+      }
+     }
+    },
+    {
+     "spk": "LAR",
+     "eshare": 1.0,
+     "partner_eshare": 1.0,
+     "n_tokens": 2540,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.16349413249019548,
+       "nonpartner_matched": -0.30682044837477235,
+       "nonpartner_all": -0.6012627561636981,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.060104733529930385,
+       "nonpartner_matched": -0.13468238899566426,
+       "nonpartner_all": -0.31234640610802333,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.10579948621287204,
+       "nonpartner_matched": -0.15783222131472213,
+       "nonpartner_all": -0.2835975931201699,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.003492384397896209,
+       "nonpartner_matched": -0.01550334369275667,
+       "nonpartner_all": -0.011481276508529772,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.0058549691423707174,
+       "nonpartner_matched": -0.018889978957419513,
+       "nonpartner_all": -0.02867159584777535,
+       "n_nonpartner": 54
+      }
+     }
+    }
+   ],
+   "adv": {
+    "top100_corpus": {
+     "matched": 0.12532225245517029,
+     "paper": 0.45033634203862705
+    },
+    "top25_corpus": {
+     "matched": 0.07579553461993101,
+     "paper": 0.270698934915535
+    },
+    "top25_conv": {
+     "matched": 0.05256711983784733,
+     "paper": 0.1851741280131466
+    },
+    "filled_pauses": {
+     "matched": 0.012123335064967183,
+     "paper": 0.007378543913807226
+    },
+    "affirmative": {
+     "matched": 0.011813395461577347,
+     "paper": 0.022897189933433516
+    }
+   }
+  },
+  {
+   "conv": "zeledon2",
+   "speakers": [
+    {
+     "spk": "MAT",
+     "eshare": 0.9957607159679699,
+     "partner_eshare": 0.998642687478792,
+     "n_tokens": 2184,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.31353006816582973,
+       "nonpartner_matched": -0.9664371564316661,
+       "nonpartner_all": -0.600634500582956,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.1761504499915096,
+       "nonpartner_matched": -0.539038755993531,
+       "nonpartner_all": -0.32509785203727476,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.21145113164980714,
+       "nonpartner_matched": -0.4497298540383284,
+       "nonpartner_all": -0.31377049615674446,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.002861266768551536,
+       "nonpartner_matched": -0.024706211341002732,
+       "nonpartner_all": -0.012739742853630028,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.058323023554811636,
+       "nonpartner_matched": -0.08749179174538695,
+       "nonpartner_all": -0.07160314576024797,
+       "n_nonpartner": 54
+      }
+     }
+    },
+    {
+     "spk": "REB",
+     "eshare": 0.998642687478792,
+     "partner_eshare": 0.9957607159679699,
+     "n_tokens": 3020,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.31353006816582973,
+       "nonpartner_matched": -0.4945266983546596,
+       "nonpartner_all": -0.5155431189114027,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.1761504499915096,
+       "nonpartner_matched": -0.2653233294498675,
+       "nonpartner_all": -0.2774124518582923,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.21145113164980714,
+       "nonpartner_matched": -0.24833584861151264,
+       "nonpartner_all": -0.2507414718892774,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.002861266768551536,
+       "nonpartner_matched": -0.014145965741955726,
+       "nonpartner_all": -0.014399078377166906,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.058323023554811636,
+       "nonpartner_matched": -0.01903082400195566,
+       "nonpartner_all": -0.02617594970392328,
+       "n_nonpartner": 54
+      }
+     }
+    }
+   ],
+   "adv": {
+    "top100_corpus": {
+     "matched": 0.41695185922733313,
+     "paper": 0.2445587415813496
+    },
+    "top25_corpus": {
+     "matched": 0.22603059273018963,
+     "paper": 0.1251047019562739
+    },
+    "top25_conv": {
+     "matched": 0.13758171967511337,
+     "paper": 0.0708048523732038
+    },
+    "filled_pauses": {
+     "matched": 0.016564821772927694,
+     "paper": 0.010708143846846931
+    },
+    "affirmative": {
+     "matched": -0.005061715681140333,
+     "paper": -0.009433475822726009
+    }
+   }
+  },
+  {
+   "conv": "zeledon3",
+   "speakers": [
+    {
+     "spk": "FEL",
+     "eshare": 0.9144508670520232,
+     "partner_eshare": 0.9355203619909502,
+     "n_tokens": 1755,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.2783315081409964,
+       "nonpartner_matched": -0.2898341322123531,
+       "nonpartner_all": -0.4695753749737989,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.1188601434398969,
+       "nonpartner_matched": -0.11750742754759805,
+       "nonpartner_all": -0.22433290777693515,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.1429190519216668,
+       "nonpartner_matched": -0.14091692689569757,
+       "nonpartner_all": -0.21018672116272133,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.009667665999380607,
+       "nonpartner_matched": -0.012377129266784892,
+       "nonpartner_all": -0.016615409652941723,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.01922699113584433,
+       "nonpartner_matched": -0.02178673539066876,
+       "nonpartner_all": -0.030968760754971316,
+       "n_nonpartner": 54
+      }
+     }
+    },
+    {
+     "spk": "ELE",
+     "eshare": 0.9355203619909502,
+     "partner_eshare": 0.9144508670520232,
+     "n_tokens": 2677,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.2783315081409964,
+       "nonpartner_matched": -0.3344182170932563,
+       "nonpartner_all": -0.5030032535198775,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.1188601434398969,
+       "nonpartner_matched": -0.1346713072172296,
+       "nonpartner_all": -0.24944866925085324,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.1429190519216668,
+       "nonpartner_matched": -0.16817073939416932,
+       "nonpartner_all": -0.241499500819678,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.009667665999380607,
+       "nonpartner_matched": -0.009978513406678751,
+       "nonpartner_all": -0.013558174838139125,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.01922699113584433,
+       "nonpartner_matched": -0.019380592282796944,
+       "nonpartner_all": -0.023762891120153277,
+       "n_nonpartner": 54
+      }
+     }
+    }
+   ],
+   "adv": {
+    "top100_corpus": {
+     "matched": 0.03379466651180829,
+     "paper": 0.2079578061058418
+    },
+    "top25_corpus": {
+     "matched": 0.0072292239425169325,
+     "paper": 0.1180306450739973
+    },
+    "top25_conv": {
+     "matched": 0.011624781223266656,
+     "paper": 0.08292405906953287
+    },
+    "filled_pauses": {
+     "matched": 0.0015101553373512138,
+     "paper": 0.005419126246159816
+    },
+    "affirmative": {
+     "matched": 0.0013566727008885206,
+     "paper": 0.008138834801717964
+    }
+   }
+  },
+  {
+   "conv": "zeledon4",
+   "speakers": [
+    {
+     "spk": "ETH",
+     "eshare": 0.7081151832460733,
+     "partner_eshare": 0.39079169006176306,
+     "n_tokens": 2309,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.3859437177658422,
+       "nonpartner_matched": -0.3598907466980741,
+       "nonpartner_all": -0.4530061244063755,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.17036119052389243,
+       "nonpartner_matched": -0.16053647203761098,
+       "nonpartner_all": -0.22555493603129573,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.19613292080009695,
+       "nonpartner_matched": -0.15764214371559582,
+       "nonpartner_all": -0.20752951120281096,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.012399271068647435,
+       "nonpartner_matched": -0.014142773930032368,
+       "nonpartner_all": -0.014092667364700365,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.0142412743581961,
+       "nonpartner_matched": -0.028499165504784197,
+       "nonpartner_all": -0.024942901521561003,
+       "n_nonpartner": 54
+      }
+     }
+    },
+    {
+     "spk": "HEN",
+     "eshare": 0.39079169006176306,
+     "partner_eshare": 0.7081151832460733,
+     "n_tokens": 1805,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.3859437177658422,
+       "nonpartner_matched": -0.4418413008672196,
+       "nonpartner_all": -0.5383624187272554,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.17036119052389243,
+       "nonpartner_matched": -0.20757641091200582,
+       "nonpartner_all": -0.27003405324920576,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.19613292080009695,
+       "nonpartner_matched": -0.22068518768475567,
+       "nonpartner_all": -0.26975298991213464,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.012399271068647435,
+       "nonpartner_matched": -0.01714448536588788,
+       "nonpartner_all": -0.013544886815351527,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.0142412743581961,
+       "nonpartner_matched": -0.019647013960414194,
+       "nonpartner_all": -0.025833972072267456,
+       "n_nonpartner": 54
+      }
+     }
+    }
+   ],
+   "adv": {
+    "top100_corpus": {
+     "matched": 0.014922306016804665,
+     "paper": 0.1097405538009733
+    },
+    "top25_corpus": {
+     "matched": 0.013695250950915977,
+     "paper": 0.07743330411635832
+    },
+    "top25_conv": {
+     "matched": -0.006969255099921218,
+     "paper": 0.04250832975737587
+    },
+    "filled_pauses": {
+     "matched": 0.0032443585793126874,
+     "paper": 0.001419506021378511
+    },
+    "affirmative": {
+     "matched": 0.009831815374403096,
+     "paper": 0.01114716243871813
+    }
+   }
+  },
+  {
+   "conv": "zeledon8",
+   "speakers": [
+    {
+     "spk": "MAR",
+     "eshare": 0.5827725437415882,
+     "partner_eshare": 0.48670557717250323,
+     "n_tokens": 3924,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.26256054270471046,
+       "nonpartner_matched": -0.33226116259683547,
+       "nonpartner_all": -0.4409821307199507,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.10377081052048287,
+       "nonpartner_matched": -0.13382529635491885,
+       "nonpartner_all": -0.21587419968559282,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.12419268513632865,
+       "nonpartner_matched": -0.14336910086624455,
+       "nonpartner_all": -0.21392715590585787,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.022541933092391806,
+       "nonpartner_matched": -0.020530248849251892,
+       "nonpartner_all": -0.0192787914683144,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.036415928617763486,
+       "nonpartner_matched": -0.029891904178091344,
+       "nonpartner_all": -0.028276308440865747,
+       "n_nonpartner": 54
+      }
+     }
+    },
+    {
+     "spk": "FLA",
+     "eshare": 0.48670557717250323,
+     "partner_eshare": 0.5827725437415882,
+     "n_tokens": 3234,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.26256054270471046,
+       "nonpartner_matched": -0.32285790469106634,
+       "nonpartner_all": -0.46138748506565086,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.10377081052048287,
+       "nonpartner_matched": -0.13401091586257302,
+       "nonpartner_all": -0.22509659781687572,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.12419268513632865,
+       "nonpartner_matched": -0.1512994081395122,
+       "nonpartner_all": -0.23526169012322573,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.022541933092391806,
+       "nonpartner_matched": -0.014762746850062547,
+       "nonpartner_all": -0.017357004172799256,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.036415928617763486,
+       "nonpartner_matched": -0.045030792193638404,
+       "nonpartner_all": -0.047507886850113694,
+       "n_nonpartner": 54
+      }
+     }
+    }
+   ],
+   "adv": {
+    "top100_corpus": {
+     "matched": 0.06499899093924044,
+     "paper": 0.18862426518809033
+    },
+    "top25_corpus": {
+     "matched": 0.030147295588263068,
+     "paper": 0.1167145882307514
+    },
+    "top25_conv": {
+     "matched": 0.023141569366549722,
+     "paper": 0.10040173787821315
+    },
+    "filled_pauses": {
+     "matched": -0.004895435242734586,
+     "paper": -0.004224035271834976
+    },
+    "affirmative": {
+     "matched": 0.0010454195681013842,
+     "paper": 0.0014761690277262304
+    }
+   }
+  },
+  {
+   "conv": "zeledon9",
+   "speakers": [
+    {
+     "spk": "CHA",
+     "eshare": 0.8083623693379791,
+     "partner_eshare": 0.9055868341273279,
+     "n_tokens": 2053,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.3083512653089746,
+       "nonpartner_matched": -0.39830600934111743,
+       "nonpartner_all": -0.4828018053379339,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.12595522452477695,
+       "nonpartner_matched": -0.17638263632738355,
+       "nonpartner_all": -0.22896363373758766,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.17382363156932018,
+       "nonpartner_matched": -0.218150502432497,
+       "nonpartner_all": -0.23179127568824653,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.007756273108613309,
+       "nonpartner_matched": -0.008091324461511552,
+       "nonpartner_all": -0.011533906482838089,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.03087300461812599,
+       "nonpartner_matched": -0.03762403766840371,
+       "nonpartner_all": -0.03294510325974198,
+       "n_nonpartner": 54
+      }
+     }
+    },
+    {
+     "spk": "GIL",
+     "eshare": 0.9055868341273279,
+     "partner_eshare": 0.8083623693379791,
+     "n_tokens": 2370,
+     "classes": {
+      "top100_corpus": {
+       "partner": -0.3083512653089746,
+       "nonpartner_matched": -0.36716248884845465,
+       "nonpartner_all": -0.4855096392953769,
+       "n_nonpartner": 54
+      },
+      "top25_corpus": {
+       "partner": -0.12595522452477695,
+       "nonpartner_matched": -0.17349077796430118,
+       "nonpartner_all": -0.24191058138456561,
+       "n_nonpartner": 54
+      },
+      "top25_conv": {
+       "partner": -0.17382363156932018,
+       "nonpartner_matched": -0.18596593354541574,
+       "nonpartner_all": -0.22343969937483102,
+       "n_nonpartner": 54
+      },
+      "filled_pauses": {
+       "partner": -0.007756273108613309,
+       "nonpartner_matched": -0.01492657875018144,
+       "nonpartner_all": -0.016214750359525718,
+       "n_nonpartner": 54
+      },
+      "affirmative": {
+       "partner": -0.03087300461812599,
+       "nonpartner_matched": -0.018577646885131763,
+       "nonpartner_all": -0.024172699004882232,
+       "n_nonpartner": 54
+      }
+     }
+    }
+   ],
+   "adv": {
+    "top100_corpus": {
+     "matched": 0.07438298378581143,
+     "paper": 0.17580445700768077
+    },
+    "top25_corpus": {
+     "matched": 0.048981482621065414,
+     "paper": 0.10948188303629969
+    },
+    "top25_conv": {
+     "matched": 0.028234586419636193,
+     "paper": 0.05379185596221858
+    },
+    "filled_pauses": {
+     "matched": 0.0037526784972331875,
+     "paper": 0.006118055312568595
+    },
+    "affirmative": {
+     "matched": -0.0027721623413582523,
+     "paper": -0.0023141034858138836
+    }
+   }
+  }
+ ],
+ "data_sha256": "be6e37a47f7cc9a153d39986c50fdabd10701bcfef199b147120b5e8984dbcf7"
+}

@@ -1,0 +1,127 @@
+{
+ "base": "/",
+ "readySelector": "#app[data-ready]",
+ "retrySelector": "#retry",
+ "errorSelector": "#error",
+ "storageKeys": [
+  "study-046-inspector"
+ ],
+ "steps": [
+  {
+   "name": "choose conversation herring2",
+   "actions": [
+    {
+     "select": [
+      "#case",
+      "herring2"
+     ]
+    }
+   ],
+   "expect": [
+    {
+     "text": [
+      "#case-title",
+      "herring2\\.cha"
+     ]
+    },
+    {
+     "count": [
+      "#evidence .speaker-card",
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "choose word class filled pauses",
+   "actions": [
+    {
+     "select": [
+      "#cls",
+      "filled_pauses"
+     ]
+    }
+   ],
+   "expect": [
+    {
+     "text": [
+      "#case-summary",
+      "^Filled pauses\\. Partner advantage over matched"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "rank by the paper control",
+   "actions": [
+    {
+     "click": "input[data-control=paper]"
+    }
+   ],
+   "expect": [
+    {
+     "text": [
+      "#case-summary",
+      "advantage over all non-partners"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "open the saved example in the inspector",
+   "actions": [
+    {
+     "click": "#example-open"
+    }
+   ],
+   "expect": [
+    {
+     "text": [
+      "#case-summary",
+      "^Top-100 corpus words\\."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "open methods and limits",
+   "actions": [
+    {
+     "click": "#methods summary"
+    }
+   ],
+   "expect": [
+    {
+     "visible": "#methods p"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "reducedExpect": [
+   {
+    "hidden": "#play"
+   },
+   {
+    "visible": "#motion-note"
+   }
+  ],
+  "play": "#play",
+  "pausedExpect": [
+   {
+    "text": [
+     "#playstate",
+     "paused"
+    ]
+   }
+  ]
+ },
+ "colorSchemes": [
+  "dark"
+ ],
+ "export": {
+  "trigger": "#export",
+  "checker": "python3 website/tools/check_export.py {file}"
+ },
+ "minTabStops": 5
+}

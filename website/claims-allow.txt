@@ -1,0 +1,7 @@
+# Structural numbers in the static pages that are not results: citation years, the arXiv identifier and the 404 status.
+2024
+2008
+2011
+2311.07703
+404
+4.0

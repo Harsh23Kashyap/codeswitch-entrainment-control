@@ -1,0 +1,31 @@
+launched 2026-12-01T17:24:30+0530
+runner started 2026-12-01T17:24:30+0530
+{
+ "primary": {
+  "endpoint": "mean over conversations of partner minus matched non-partner score, top-100 corpus words",
+  "mean": 0.11019363711287182,
+  "se": 0.02960757197911545,
+  "lo": 0.049443917407236165,
+  "hi": 0.17094335681850747,
+  "t": 3.721805935002035,
+  "p_two_sided": 0.0009194534380624891,
+  "df": 27,
+  "n": 28,
+  "d_z": 0.703355209432829
+ },
+ "mechanism": {
+  "rho": 0.12312733665864076,
+  "p": 1.5704099636151175e-06,
+  "n_pairs": 1512
+ },
+ "R": {
+  "ratio": 0.44584374690934314,
+  "n": 28,
+  "bounded": true,
+  "lo": 0.21301406627604216,
+  "hi": 0.6841037970999492
+ }
+}
+receipt seconds 2.596 returncode 0 timed_out False
+exit_code 0
+finished 2026-12-01T17:24:32+0530

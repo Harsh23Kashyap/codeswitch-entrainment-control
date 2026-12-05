@@ -1,0 +1,71 @@
+Entrainment in code-switched speech, with a language-mix control
+Skip to content
+*STUDY:
+lexical entrainment in Miami English and Spanish conversation
+Loading saved results
+The saved results could not be loaded. The page needs
+data.json
+, which is built from the validated run.
+Retry
+Do code-switching partners match each other's words beyond sharing a language mix?
+The paper's result, its 39 conversations
+Bhattacharya, Ding, Nguyen and Hirschberg (NAACL 2024) compared how alike two conversation partners are in their word use with how alike each speaker is to people from other conversations. Partners came out more alike in 38 or 39 of the 39 conversations for each word class.
+Our result against non-partners matched on English share
+Our result against the paper's control
+One saved conversation from the middle of the chart
+Open this conversation in the inspector
+The paper: entrainment in spontaneous code-switched speech
+The paper asks whether bilingual speakers grow alike as they talk, which is called entrainment, in conversations where they switch between English and Spanish. It uses the Bangor Miami corpus, recorded conversations between bilingual speakers in Miami.
+The lexical test, in plain terms: pick a class of words, such as the most frequent words in the corpus or filled pauses like uh and um. For two speakers, Equation 1 adds up how far apart their rates of using each word are, and flips the sign. Zero means the two use the class identically; more negative means less alike. Each speaker is scored against the partner and against non-partners, speakers from other conversations. Entrainment shows when the partner is closer than the average non-partner. The paper does not spell out the non-partner set; our reimplementation uses every speaker of the other conversations in the cohort.
+What we reproduced, on the public transcripts
+How close we came, under the paper's control
+Reproduction details
+No author code or outputs are released, so the test is a reimplementation in Python from the paper's description. The per-conversation entrainment rule is this study's own, because the paper does not describe its test.
+The development slice, before the seal
+That miss was recorded before the protocol was sealed, and no effect-size reproduction is claimed.
+Our extension: a control matched on English share
+The paper-style control, as we reimplemented it, is the average over all non-partners. It does not hold language mix fixed, and partners in these conversations mix English and Spanish in similar proportions. If speakers with similar mixes use frequent words alike whether or not they talked, part of the partner advantage could come from shared language choice. Our control keeps, for each speaker, the 5 non-partners whose English share is closest to the partner's.
+Why language mix needs matching, evaluation speakers
+Against non-partners matched on English share, 28 evaluation conversations
+Comparing the two controls on the same 28 conversations
+How the matched control is built
+For each speaker, the non-partners are the speakers of the other evaluation conversations. English share is the fraction of a speaker's English and Spanish tokens that are English. The matched control is the mean Equation 1 score against the 5 non-partners whose English share is closest to the partner's, ties broken by conversation name and speaker code. The protocol, code and lockfile were sealed before the evaluation conversations were scored.
+Inspector: one evaluation conversation at a time
+Pick a conversation and a word class to see both speakers' saved scores against the partner and against each control, then export the case. The chart ranks the 28 evaluation conversations by the advantage under the control you choose.
+Conversation
+Word class
+Rank the chart by
+Matched non-partners
+All non-partners, the paper's control
+Play through the chart
+Pause
+Export this case
+Playback:
+paused
+Playback is off because your system asks for reduced motion. Pick conversations one at a time instead.
+Advantage of the partner over each control, Equation 1 units, top-100 corpus words. Filled dot: matched non-partners. Open ring: all non-partners. Right of the zero line means the partner is closer.
+How the inspector works
+Every value comes from the saved, validated run: the per-speaker records in
+results/eval/extension-eval.json
+, copied into
+data.json
+by the build, which checks that they average back to the saved conversation-level results. A conversation's advantage is the partner score minus the mean of its two speakers' control scores. The export holds the case values plus the package version, the data hash and the claim ids it supports;
+tools/check_export.py
+checks a file against
+data.json
+.
+Methods, evidence and sources
+Methods and limits
+The cohort is the dyadic code-switched conversations of the public transcripts: 7 for development before the seal, 28 for evaluation. The conversation is the unit of the primary test. Speaker-level tests treat 56 clustered speakers as independent.
+Matching uses English share only, through the 5 nearest non-partners; no other speaker or conversation property is matched, and the saved output does not record how close the matched non-partners' English share is to the partner's.
+Tokens, spelling variants and word lists are this study's reading of the transcription conventions. The validator rewrote those rules from the sealed code, so a convention misread the same way in both would not be caught. One corpus and lexical measures only: the paper's perplexity, acoustic and code-switching measures were not run.
+Evidence and checks
+Checks on the evaluation run
+Each result on this page carries its evidence label from the study's claims file.
+Sources and licenses
+Paper: Bhattacharya, Ding, Nguyen and Hirschberg, "Measuring Entrainment in Spontaneous Code-switched Speech", NAACL 2024, arXiv 2311.07703.
+Equation 1 comes from Nenkova, Gravano and Hirschberg (2008).
+Data: the Bangor Miami corpus transcripts from BangorTalk (Deuchar and Parafita Couto, 2011), GPLv3 or later, for research and educational use. This page shows only scores derived from them and speaker codes, no utterances.
+Design guidance: Unslop by Damir Sokolovsky, CC BY 4.0. Built with Vite and TypeScript.
+Built by Harsh Kashyap.
+An independent study of Measuring Entrainment in Spontaneous Code-switched Speech; not affiliated with or endorsed by its authors.

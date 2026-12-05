@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Entrainment in code-switched speech, with a language-mix control</title>
+  <meta name="description" content="An independent study of lexical entrainment in the Bangor Miami conversations: the paper's test reimplemented, and a control matched on English share added.">
+  <script type="module" crossorigin src="/codeswitch-entrainment-control/assets/main-DgsyMTZZ.js"></script>
+  <link rel="stylesheet" crossorigin href="/codeswitch-entrainment-control/assets/main-CuanyJCi.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <p class="masthead-line"><span class="mono">*STUDY:</span> lexical entrainment in Miami English and Spanish conversation</p>
+  </header>
+  <main id="main">
+    <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+    <div id="error" hidden>
+      <p>The saved results could not be loaded. The page needs <span class="mono">data.json</span>, which is built from the validated run.</p>
+      <button id="retry" type="button">Retry</button>
+    </div>
+    <div id="app" hidden>
+      <section class="hero" aria-labelledby="question">
+        <div class="hero-text">
+          <h1 id="question">Do code-switching partners match each other's words beyond sharing a language mix?</h1>
+          <h2 class="lead-head">The paper's result on its 39 conversations</h2>
+          <p>Bhattacharya, Ding, Nguyen and Hirschberg (NAACL 2024) compared how alike two conversation partners are in their word use with how alike each speaker is to people from other conversations. Partners came out more alike in 38 or 39 of the 39 conversations for each word class.</p>
+          <h2 class="lead-head">Our result against non-partners matched on English share</h2>
+          <p class="claim-lead" data-claim="C1"></p>
+          <h2 class="lead-head">Our result against the paper's control</h2>
+          <p class="claim-lead" data-claim="C4"></p>
+        </div>
+        <figure class="example" aria-labelledby="example-title">
+          <h2 id="example-title" class="example-title">One saved conversation from the middle of the chart</h2>
+          <div id="example"></div>
+          <p><a id="example-open" class="button" href="#inspector">Open this conversation in the inspector</a></p>
+        </figure>
+      </section>
+
+      <section class="half" aria-labelledby="paper-head">
+        <h2 id="paper-head">The paper: entrainment in spontaneous code-switched speech</h2>
+        <div class="prose">
+          <p>The paper asks whether bilingual speakers grow alike as they talk (entrainment) in conversations where they switch between English and Spanish. It uses the Bangor Miami corpus, recorded conversations between bilingual speakers in Miami.</p>
+          <p>The lexical test picks a class of words, such as the most frequent words in the corpus or filled pauses like uh and um. For two speakers, Equation 1 adds up how far apart their rates of using each word are, and flips the sign. Zero means the two use the class identically; more negative means less alike. Each speaker is scored against the partner and against non-partners, speakers from other conversations. Entrainment shows when the partner is closer than the average non-partner. The paper does not spell out the non-partner set; our reimplementation uses every speaker of the other conversations in the cohort.</p>
+        </div>
+        <h3>What we reproduced, on the public transcripts</h3>
+        <p class="claim" data-claim="C14"></p>
+        <h3>How close we came, under the paper's control</h3>
+        <p class="claim" data-claim="C11"></p>
+        <p class="claim" data-claim="C12"></p>
+        <details id="reproduction">
+          <summary>Reproduction details</summary>
+          <div class="prose">
+            <p>No author code or outputs are released, so the test is a reimplementation in Python from the paper's description. The per-conversation entrainment rule is this study's own, because the paper does not describe its test.</p>
+            <h4>The development slice, before the seal</h4>
+            <p class="claim" data-claim="C13"></p>
+            <p>That miss was recorded before the protocol was sealed, and no effect-size reproduction is claimed.</p>
+          </div>
+        </details>
+      </section>
+
+      <section class="half" aria-labelledby="ours-head">
+        <h2 id="ours-head">Our extension: a control matched on English share</h2>
+        <div class="prose">
+          <p>The paper-style control, as we reimplemented it, is the average over all non-partners. It does not hold language mix fixed, and partners in these conversations mix English and Spanish in similar proportions. If speakers with similar mixes use frequent words alike whether or not they talked, part of the partner advantage could come from shared language choice. Our control keeps, for each speaker, the 5 non-partners whose English share is closest to the partner's.</p>
+        </div>
+        <h3>Why language mix needs matching, evaluation speakers</h3>
+        <p class="claim" data-claim="C7"></p>
+        <p class="claim" data-claim="C8"></p>
+        <h3>Against non-partners matched on English share, 28 evaluation conversations</h3>
+        <p class="claim" data-claim="C2"></p>
+        <p class="claim" data-claim="C3"></p>
+        <p class="claim" data-claim="C9"></p>
+        <h3>Comparing the two controls on the same 28 conversations</h3>
+        <p class="claim" data-claim="C5"></p>
+        <p class="claim" data-claim="C6"></p>
+        <p class="claim" data-claim="C10"></p>
+        <details id="extension">
+          <summary>How the matched control is built</summary>
+          <div class="prose">
+            <p>For each speaker, the non-partners are the speakers of the other evaluation conversations. English share is the fraction of a speaker's English and Spanish tokens that are English. The matched control is the mean Equation 1 score against the 5 non-partners whose English share is closest to the partner's, ties broken by conversation name and speaker code. The protocol, code and lockfile were sealed before the evaluation conversations were scored.</p>
+          </div>
+        </details>
+      </section>
+
+      <section id="inspector" class="half inspector" aria-labelledby="inspector-head" tabindex="-1">
+        <h2 id="inspector-head">Inspector: one evaluation conversation at a time</h2>
+        <p class="prose">Pick a conversation and a word class to see both speakers' saved scores against the partner and against each control, then export the case. The chart ranks the 28 evaluation conversations by the advantage under the control you choose.</p>
+        <div class="inspector-grid">
+          <div class="inspector-panel">
+            <div class="controls">
+              <label class="field"><span>Conversation</span><select id="case"></select></label>
+              <label class="field"><span>Word class</span><select id="cls"></select></label>
+              <fieldset class="field">
+                <legend>Rank the chart by</legend>
+                <label class="choice"><input type="radio" name="control" value="matched" data-control="matched" checked> Matched non-partners</label>
+                <label class="choice"><input type="radio" name="control" value="paper" data-control="paper"> All non-partners, the paper's control</label>
+              </fieldset>
+            </div>
+            <h3 id="case-title" class="case-title mono"></h3>
+            <p id="case-summary" class="case-summary"></p>
+            <div id="evidence" class="stack-grid"></div>
+            <div class="actions">
+              <button id="play" type="button">Play through the chart</button>
+              <button id="pause" type="button" disabled>Pause</button>
+              <button id="export" type="button" class="primary">Export this case</button>
+            </div>
+            <p class="playstate">Playback: <span id="playstate">paused</span></p>
+            <p id="motion-note" class="note" hidden>Playback is off because your system asks for reduced motion. Pick conversations one at a time instead.</p>
+          </div>
+          <figure class="chart-figure">
+            <figcaption id="chart-caption">Advantage of the partner over each control, Equation 1 units, top-100 corpus words. Filled dot: matched non-partners. Open ring: all non-partners. Right of the zero line means the partner is closer.</figcaption>
+            <div class="scroll-region" role="region" aria-labelledby="chart-caption" tabindex="0">
+              <div id="chart"></div>
+            </div>
+          </figure>
+        </div>
+        <details id="application">
+          <summary>How the inspector works</summary>
+          <div class="prose">
+            <p>Every value comes from the saved, validated run: the per-speaker records in <span class="mono">results/eval/extension-eval.json</span>, copied into <span class="mono">data.json</span> by the build, which checks that they average back to the saved conversation-level results. A conversation's advantage is the partner score minus the mean of its two speakers' control scores. The export holds the case values plus the package version, the data hash and the claim ids it supports; <span class="mono">tools/check_export.py</span> checks a file against <span class="mono">data.json</span>.</p>
+          </div>
+        </details>
+      </section>
+
+      <section class="half" aria-labelledby="more-head">
+        <h2 id="more-head">Methods, evidence and sources</h2>
+        <details id="methods">
+          <summary>Methods and limits</summary>
+          <div class="prose">
+            <p>The cohort is the dyadic code-switched conversations of the public transcripts: 7 for development before the seal, 28 for evaluation. The conversation is the unit of the primary test. Speaker-level tests treat 56 clustered speakers as independent.</p>
+            <p>Matching uses English share only, through the 5 nearest non-partners; no other speaker or conversation property is matched, and the saved output does not record how close the matched non-partners' English share is to the partner's.</p>
+            <p>Tokens, spelling variants and word lists are this study's reading of the transcription conventions. The validator rewrote those rules from the sealed code, so a convention misread the same way in both would not be caught. One corpus and lexical measures only: the paper's perplexity, acoustic and code-switching measures were not run.</p>
+          </div>
+        </details>
+        <details id="evidence-checks">
+          <summary>Evidence and checks</summary>
+          <div class="prose">
+            <h3>Checks on the evaluation run</h3>
+            <p class="claim" data-claim="C15"></p>
+            <p class="claim" data-claim="C16"></p>
+            <p>The tag after each result is its evidence label from the study's claims file.</p>
+          </div>
+        </details>
+        <details id="sources">
+          <summary>Sources and licenses</summary>
+          <div class="prose">
+            <p>Paper: Bhattacharya, Ding, Nguyen and Hirschberg, "Measuring Entrainment in Spontaneous Code-switched Speech", NAACL 2024, arXiv 2311.07703.</p>
+            <p>Equation 1 comes from Nenkova, Gravano and Hirschberg (2008).</p>
+            <p>Data: the Bangor Miami corpus transcripts from BangorTalk (Deuchar and Parafita Couto, 2011), GPLv3 or later, for research and educational use. This page shows only scores derived from them and speaker codes, no utterances.</p>
+            <p>Design guidance: Unslop by Damir Sokolovsky, CC BY 4.0. Built with Vite and TypeScript.</p>
+          </div>
+        </details>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <p>Built by Harsh Kashyap.</p>
+    <p>An independent study of Measuring Entrainment in Spontaneous Code-switched Speech; not affiliated with or endorsed by its authors.</p>
+  </footer>
+<p style="padding:1rem;text-align:center;font:inherit"><a href="https://github.com/Harsh23Kashyap/codeswitch-entrainment-control">Source and supplied research evidence</a></p></body>
+</html>

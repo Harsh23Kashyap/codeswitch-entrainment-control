@@ -1,0 +1,13 @@
+Using CPython 3.13.14
+Resolved 9 packages in 538ms
+Using CPython 3.13.14
+Creating virtual environment at: .venv
+Resolved 9 packages in 21ms
+Installed 7 packages in 831ms
+ + iniconfig==2.3.1
+ + numpy==2.3.5
+ + packaging==26.4
+ + pluggy==1.7.0
+ + pygments==2.21.0
+ + pytest==9.0.1
+ + scipy==1.18.1

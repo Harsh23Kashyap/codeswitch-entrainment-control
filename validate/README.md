@@ -1,0 +1,4 @@
+# validate
+
+- `validate_eval.py`: separately implemented validator. It has its own CHAT parser and statistics (scipy only for the t distribution) and imports nothing from `src/` or `scripts/`. It recomputes all 28 evaluation conversations from the raw files, checks the saved outputs, and rejects planted corruptions. It writes `results/extension-eval-validation.json` inside the folder it is given, so run it on a copy (step `validator-on-copy` in `codex-tasks.json`). It reads the archive from `../../cache/bangor-miami/` relative to that folder.
+- `compare_rerun.py`: compares a rerun in `results/rerun/results/eval/` with `results/eval/` under the protocol's tolerance (floats within 1e-12, everything else exact, timings excluded). Without `--write` it only prints; `--write` creates `results/rerun.json` and never overwrites it.

@@ -1,0 +1,33 @@
+{
+ "slice": "development",
+ "dev_conversations": [
+  "herring11",
+  "herring15",
+  "herring17",
+  "sastre10",
+  "sastre4",
+  "sastre8",
+  "zeledon6"
+ ],
+ "n_cohort": 35,
+ "n_eval_untouched": 28,
+ "k_match": 5,
+ "classes": {
+  "top100_corpus": {
+   "speaker_level": {
+    "t": 3.5075731526771072,
+    "p_two_sided": 0.0038576226414377334,
+    "df": 13,
+    "n": 14,
+    "d": 0.9374383568831615
+   },
+   "conversation_level": {
+    "t": 2.437550559055462,
+    "p_two_sided": 0.05063997641842691,
+    "df": 6,
+    "n": 7,
+    "d": 0.9213075124867448
+   },
+   "mean_partner": -0.31228014825842315,
+   "mean_nonpartner": -0.5254187224527862,
+   "conversations_entraining": 
