@@ -23,7 +23,7 @@
           <h1 id="question">Do bilingual conversation partners use more of the same words?</h1>
           <h2 class="lead-head">The paper's result on its 39 conversations</h2>
           <p>Bhattacharya, Ding, Nguyen and Hirschberg (NAACL 2024) compared how alike two conversation partners are in their word use with how alike each speaker is to people from other conversations. Partners came out more alike in 38 or 39 of the 39 conversations for each word class.</p>
-          <h2 class="lead-head">Our result against non-partners matched on English share</h2>
+          <h2 class="lead-head">What changed after matching English share</h2>
           <p class="claim-lead" data-claim="C1"></p>
           <h2 class="lead-head">Our result against the paper's control</h2>
           <p class="claim-lead" data-claim="C4"></p>
@@ -38,8 +38,8 @@
       <section class="half" aria-labelledby="paper-head">
         <h2 id="paper-head">The paper: entrainment in spontaneous code-switched speech</h2>
         <div class="prose">
-          <p>The paper asks whether bilingual speakers grow alike as they talk (entrainment) in conversations where they switch between English and Spanish. It uses the Bangor Miami corpus, recorded conversations between bilingual speakers in Miami.</p>
-          <p>The lexical test picks a class of words, such as the most frequent words in the corpus or filled pauses like uh and um. For two speakers, Equation 1 adds up how far apart their rates of using each word are, and flips the sign. Zero means the two use the class identically; more negative means less alike. Each speaker is scored against the partner and against non-partners, speakers from other conversations. Entrainment shows when the partner is closer than the average non-partner. The paper does not spell out the non-partner set; our reimplementation uses every speaker of the other conversations in the cohort.</p>
+          <p>The paper tests whether bilingual conversation partners use similar words, a form of entrainment, in conversations where they switch between English and Spanish. It uses the Bangor Miami corpus, recorded conversations between bilingual speakers in Miami.</p>
+          <p>The test compares speakers’ use of a word class, such as the most frequent words in the corpus or filled pauses like uh and um. For two speakers, Equation 1 adds up how far apart their rates of using each word are, and reports their negative sum. Zero means the frequencies match. More negative scores mean the frequencies differ more. Each speaker is scored against the partner and against non-partners, speakers from other conversations. Entrainment shows when the partner is closer than the average non-partner. The paper does not spell out the non-partner set; our reimplementation uses every speaker of the other conversations in the cohort.</p>
         </div>
         <h3>What we reproduced, on the public transcripts</h3>
         <p class="claim" data-claim="C14"></p>
@@ -62,7 +62,7 @@
         <div class="prose">
           <p>The paper-style control, as we reimplemented it, is the average over all non-partners. It does not hold language mix fixed, and partners in these conversations mix English and Spanish in similar proportions. If speakers with similar mixes use frequent words alike whether or not they talked, part of the partner advantage could come from shared language choice. Our control keeps, for each speaker, the 5 non-partners whose English share is closest to the partner's.</p>
         </div>
-        <h3>Why language mix needs matching, evaluation speakers</h3>
+        <h3>Why English share matters for the comparison</h3>
         <p class="claim" data-claim="C7"></p>
         <p class="claim" data-claim="C8"></p>
         <h3>Against non-partners matched on English share, 28 evaluation conversations</h3>
@@ -82,7 +82,7 @@
       </section>
 
       <section id="inspector" class="half inspector" aria-labelledby="inspector-head" tabindex="-1">
-        <h2 id="inspector-head">Inspector: one evaluation conversation at a time</h2>
+        <h2 id="inspector-head">Compare the two controls for one conversation</h2>
         <p class="prose">Pick a conversation and a word class to see both speakers' saved scores against the partner and against each control, then export the case. The chart ranks the 28 evaluation conversations by the advantage under the control you choose.</p>
         <div class="inspector-grid">
           <div class="inspector-panel">
