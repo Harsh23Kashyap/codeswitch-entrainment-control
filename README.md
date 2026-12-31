@@ -2,6 +2,9 @@
 
 An independent study of "Measuring Entrainment in Spontaneous Code-switched Speech" (Bhattacharya, Ding, Nguyen and Hirschberg, NAACL 2024, arXiv 2311.07703v2); not affiliated with or endorsed by its authors. Built by Harsh Kashyap.
 
+- [Live study and interactive explorer](https://harsh23kashyap.github.io/codeswitch-entrainment-control/)
+- [GitHub repository](https://github.com/Harsh23Kashyap/codeswitch-entrainment-control)
+
 The study reimplements the paper's lexical entrainment test (Section 5.1, Equation 1, five word classes) on the public Bangor Miami CHAT transcripts and adds one control the paper does not have. It works from the public text transcripts and free software only. The audio was not used, and nothing new was recorded.
 
 ## The question
